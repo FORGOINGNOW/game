@@ -1,6 +1,6 @@
 # RPG 数据底座 v2
 
-规范依据为本机 Downloads/rpg.md。默认运行 `python pipeline.py`，使用 `--verify-only` 可在只读事务中校验并重发聚合产物。入口读取既有 RPG_DB_USER、RPG_DB_HOST、RPG_DB_PORT 配置并无回显询问密码。独立 MySQL 库为 `codex_content_rpg_v2`。旧的 84 天分析入口可以加 `--legacy` 执行。
+规范依据为本机 Downloads/rpg.md。默认运行 `python pipeline.py`，使用 `--verify-only` 可在只读事务中校验并重发聚合产物。入口读取既有 RPG_DB_USER、RPG_DB_HOST、RPG_DB_PORT 配置并无回显询问密码。独立 MySQL 库为 `codex_content_rpg_v2`。
 
 ## 数据模型与运行
 
