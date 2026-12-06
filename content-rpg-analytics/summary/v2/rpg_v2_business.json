@@ -1,0 +1,1180 @@
+{
+  "phases": [
+    {
+      "version": 1,
+      "phase": "上半开池 3 日",
+      "mean_dau": 589.0,
+      "draws": 13360,
+      "gross_rmb": 32454.0
+    },
+    {
+      "version": 1,
+      "phase": "首轮内容消耗",
+      "mean_dau": 386.27272727272725,
+      "draws": 3970,
+      "gross_rmb": 2262.0
+    },
+    {
+      "version": 1,
+      "phase": "上半尾段",
+      "mean_dau": 342.2857142857143,
+      "draws": 6370,
+      "gross_rmb": 21348.0
+    },
+    {
+      "version": 1,
+      "phase": "下半开池 3 日",
+      "mean_dau": 679.0,
+      "draws": 14830,
+      "gross_rmb": 44748.0
+    },
+    {
+      "version": 1,
+      "phase": "下半尾段",
+      "mean_dau": 383.55555555555554,
+      "draws": 11040,
+      "gross_rmb": 39726.0
+    },
+    {
+      "version": 2,
+      "phase": "上半开池 3 日",
+      "mean_dau": 1041.6666666666667,
+      "draws": 19780,
+      "gross_rmb": 60762.0
+    },
+    {
+      "version": 2,
+      "phase": "首轮内容消耗",
+      "mean_dau": 464.45454545454544,
+      "draws": 5450,
+      "gross_rmb": 18168.0
+    },
+    {
+      "version": 2,
+      "phase": "上半尾段",
+      "mean_dau": 413.57142857142856,
+      "draws": 7460,
+      "gross_rmb": 41196.0
+    },
+    {
+      "version": 2,
+      "phase": "下半开池 3 日",
+      "mean_dau": 957.3333333333334,
+      "draws": 26460,
+      "gross_rmb": 103608.0
+    },
+    {
+      "version": 2,
+      "phase": "下半尾段",
+      "mean_dau": 525.0555555555555,
+      "draws": 12560,
+      "gross_rmb": 35802.0
+    }
+  ],
+  "survival": {
+    "limited_char": {
+      "sequences": 2662.0,
+      "completed": 938.0,
+      "censored": 1724.0,
+      "restricted_mean": 62.8794577111184,
+      "last_supported_draw": 84,
+      "curve": [
+        {
+          "draw": 1,
+          "risk": 2662.0,
+          "five_star_cdf": 0.00638617580766343
+        },
+        {
+          "draw": 2,
+          "risk": 2618.0,
+          "five_star_cdf": 0.011699618717782911
+        },
+        {
+          "draw": 3,
+          "risk": 2575.0,
+          "five_star_cdf": 0.015153872477604247
+        },
+        {
+          "draw": 4,
+          "risk": 2529.0,
+          "five_star_cdf": 0.020605768794454193
+        },
+        {
+          "draw": 5,
+          "risk": 2488.0,
+          "five_star_cdf": 0.028478712775206194
+        },
+        {
+          "draw": 6,
+          "risk": 2440.0,
+          "five_star_cdf": 0.034053015242889506
+        },
+        {
+          "draw": 7,
+          "risk": 2415.0,
+          "five_star_cdf": 0.04005268595566658
+        },
+        {
+          "draw": 8,
+          "risk": 2388.0,
+          "five_star_cdf": 0.04809244570478155
+        },
+        {
+          "draw": 9,
+          "risk": 2355.0,
+          "five_star_cdf": 0.05253872302845353
+        },
+        {
+          "draw": 10,
+          "risk": 2335.0,
+          "five_star_cdf": 0.058625198041118765
+        },
+        {
+          "draw": 11,
+          "risk": 2307.0,
+          "five_star_cdf": 0.06474597048558484
+        },
+        {
+          "draw": 12,
+          "risk": 2279.0,
+          "five_star_cdf": 0.06802900349836027
+        },
+        {
+          "draw": 13,
+          "risk": 2259.0,
+          "five_star_cdf": 0.07669274450169561
+        },
+        {
+          "draw": 14,
+          "risk": 2226.0,
+          "five_star_cdf": 0.08415884090734227
+        },
+        {
+          "draw": 15,
+          "risk": 2192.0,
+          "five_star_cdf": 0.08875475913271602
+        },
+        {
+          "draw": 16,
+          "risk": 2164.0,
+          "five_star_cdf": 0.09422896806583747
+        },
+        {
+          "draw": 17,
+          "risk": 2137.0,
+          "five_star_cdf": 0.0988913365034958
+        },
+        {
+          "draw": 18,
+          "risk": 2117.0,
+          "five_star_cdf": 0.1039991796598293
+        },
+        {
+          "draw": 19,
+          "risk": 2090.0,
+          "five_star_cdf": 0.11085851608348607
+        },
+        {
+          "draw": 20,
+          "risk": 2062.0,
+          "five_star_cdf": 0.11603295730899443
+        },
+        {
+          "draw": 21,
+          "risk": 1691.0,
+          "five_star_cdf": 0.11969219403213871
+        },
+        {
+          "draw": 22,
+          "risk": 1672.0,
+          "five_star_cdf": 0.12548369275561144
+        },
+        {
+          "draw": 23,
+          "risk": 1653.0,
+          "five_star_cdf": 0.1302451245554902
+        },
+        {
+          "draw": 24,
+          "risk": 1638.0,
+          "five_star_cdf": 0.13608596926238248
+        },
+        {
+          "draw": 25,
+          "risk": 1620.0,
+          "five_star_cdf": 0.14141877192125674
+        },
+        {
+          "draw": 26,
+          "risk": 1604.0,
+          "five_star_cdf": 0.14463042240035429
+        },
+        {
+          "draw": 27,
+          "risk": 1584.0,
+          "five_star_cdf": 0.1473304526326764
+        },
+        {
+          "draw": 28,
+          "risk": 1574.0,
+          "five_star_cdf": 0.1500390598352409
+        },
+        {
+          "draw": 29,
+          "risk": 1563.0,
+          "five_star_cdf": 0.15167046279141128
+        },
+        {
+          "draw": 30,
+          "risk": 1549.0,
+          "five_star_cdf": 0.15386111362990995
+        },
+        {
+          "draw": 31,
+          "risk": 1502.0,
+          "five_star_cdf": 0.16005786978841252
+        },
+        {
+          "draw": 32,
+          "risk": 1484.0,
+          "five_star_cdf": 0.1662838559287949
+        },
+        {
+          "draw": 33,
+          "risk": 1466.0,
+          "five_star_cdf": 0.17083346653764186
+        },
+        {
+          "draw": 34,
+          "risk": 1452.0,
+          "five_star_cdf": 0.17540187719032707
+        },
+        {
+          "draw": 35,
+          "risk": 1442.0,
+          "five_star_cdf": 0.18169215413270323
+        },
+        {
+          "draw": 36,
+          "risk": 1424.0,
+          "five_star_cdf": 0.18743869799413093
+        },
+        {
+          "draw": 37,
+          "risk": 1404.0,
+          "five_star_cdf": 0.19206867692293927
+        },
+        {
+          "draw": 38,
+          "risk": 1392.0,
+          "five_star_cdf": 0.1967119603888995
+        },
+        {
+          "draw": 39,
+          "risk": 1373.0,
+          "five_star_cdf": 0.20080738375181117
+        },
+        {
+          "draw": 40,
+          "risk": 1352.0,
+          "five_star_cdf": 0.2102652845358134
+        },
+        {
+          "draw": 41,
+          "risk": 1012.0,
+          "five_star_cdf": 0.21572787644119806
+        },
+        {
+          "draw": 42,
+          "risk": 991.0,
+          "five_star_cdf": 0.22285042852195402
+        },
+        {
+          "draw": 43,
+          "risk": 962.0,
+          "five_star_cdf": 0.22608181967155094
+        },
+        {
+          "draw": 44,
+          "risk": 938.0,
+          "five_star_cdf": 0.22855703773230296
+        },
+        {
+          "draw": 45,
+          "risk": 923.0,
+          "five_star_cdf": 0.23273603536105536
+        },
+        {
+          "draw": 46,
+          "risk": 911.0,
+          "five_star_cdf": 0.23526270044768194
+        },
+        {
+          "draw": 47,
+          "risk": 891.0,
+          "five_star_cdf": 0.2412707375934352
+        },
+        {
+          "draw": 48,
+          "risk": 878.0,
+          "five_star_cdf": 0.2429990502640652
+        },
+        {
+          "draw": 49,
+          "risk": 871.0,
+          "five_star_cdf": 0.24647551846032667
+        },
+        {
+          "draw": 50,
+          "risk": 863.0,
+          "five_star_cdf": 0.2482218092634314
+        },
+        {
+          "draw": 51,
+          "risk": 850.0,
+          "five_star_cdf": 0.25264403391482293
+        },
+        {
+          "draw": 52,
+          "risk": 840.0,
+          "five_star_cdf": 0.25887200029886603
+        },
+        {
+          "draw": 53,
+          "risk": 823.0,
+          "five_star_cdf": 0.2615735604435846
+        },
+        {
+          "draw": 54,
+          "risk": 814.0,
+          "five_star_cdf": 0.2670165071725017
+        },
+        {
+          "draw": 55,
+          "risk": 804.0,
+          "five_star_cdf": 0.2706631912164196
+        },
+        {
+          "draw": 56,
+          "risk": 794.0,
+          "five_star_cdf": 0.2725003116415671
+        },
+        {
+          "draw": 57,
+          "risk": 791.0,
+          "five_star_cdf": 0.2725003116415671
+        },
+        {
+          "draw": 58,
+          "risk": 789.0,
+          "five_star_cdf": 0.27526647015243566
+        },
+        {
+          "draw": 59,
+          "risk": 782.0,
+          "five_star_cdf": 0.283607393130221
+        },
+        {
+          "draw": 60,
+          "risk": 767.0,
+          "five_star_cdf": 0.28827748835101485
+        },
+        {
+          "draw": 61,
+          "risk": 454.0,
+          "five_star_cdf": 0.292980500542528
+        },
+        {
+          "draw": 62,
+          "risk": 445.0,
+          "five_star_cdf": 0.2945693084064773
+        },
+        {
+          "draw": 63,
+          "risk": 442.0,
+          "five_star_cdf": 0.2993572995258904
+        },
+        {
+          "draw": 64,
+          "risk": 438.0,
+          "five_star_cdf": 0.3073555038692022
+        },
+        {
+          "draw": 65,
+          "risk": 431.0,
+          "five_star_cdf": 0.30896256766532926
+        },
+        {
+          "draw": 66,
+          "risk": 428.0,
+          "five_star_cdf": 0.3105771411053636
+        },
+        {
+          "draw": 67,
+          "risk": 420.0,
+          "five_star_cdf": 0.3105771411053636
+        },
+        {
+          "draw": 68,
+          "risk": 415.0,
+          "five_star_cdf": 0.3188834406101183
+        },
+        {
+          "draw": 69,
+          "risk": 409.0,
+          "five_star_cdf": 0.3255447272545181
+        },
+        {
+          "draw": 70,
+          "risk": 402.0,
+          "five_star_cdf": 0.3305779755585889
+        },
+        {
+          "draw": 71,
+          "risk": 398.0,
+          "five_star_cdf": 0.3322599404441201
+        },
+        {
+          "draw": 72,
+          "risk": 396.0,
+          "five_star_cdf": 0.3322599404441201
+        },
+        {
+          "draw": 73,
+          "risk": 395.0,
+          "five_star_cdf": 0.3339504216075527
+        },
+        {
+          "draw": 74,
+          "risk": 391.0,
+          "five_star_cdf": 0.3714263569646725
+        },
+        {
+          "draw": 75,
+          "risk": 365.0,
+          "five_star_cdf": 0.43858902019310475
+        },
+        {
+          "draw": 76,
+          "risk": 324.0,
+          "five_star_cdf": 0.5529505160796946
+        },
+        {
+          "draw": 77,
+          "risk": 256.0,
+          "five_star_cdf": 0.6559814518269524
+        },
+        {
+          "draw": 78,
+          "risk": 195.0,
+          "five_star_cdf": 0.7759468942667844
+        },
+        {
+          "draw": 79,
+          "risk": 127.0,
+          "five_star_cdf": 0.8641567784137196
+        },
+        {
+          "draw": 80,
+          "risk": 74.0,
+          "five_star_cdf": 0.9228997931537328
+        },
+        {
+          "draw": 81,
+          "risk": 29.0,
+          "five_star_cdf": 0.9601205826657239
+        },
+        {
+          "draw": 82,
+          "risk": 15.0,
+          "five_star_cdf": 0.9787309774217194
+        },
+        {
+          "draw": 83,
+          "risk": 8.0,
+          "five_star_cdf": 0.9946827443554298
+        },
+        {
+          "draw": 84,
+          "risk": 2.0,
+          "five_star_cdf": 1.0
+        }
+      ]
+    },
+    "limited_weapon": {
+      "sequences": 56.0,
+      "completed": 26.0,
+      "censored": 30.0,
+      "restricted_mean": 64.2867031042272,
+      "last_supported_draw": 82,
+      "curve": [
+        {
+          "draw": 1,
+          "risk": 56.0,
+          "five_star_cdf": 0.0
+        },
+        {
+          "draw": 2,
+          "risk": 56.0,
+          "five_star_cdf": 0.017857142857142905
+        },
+        {
+          "draw": 3,
+          "risk": 55.0,
+          "five_star_cdf": 0.017857142857142905
+        },
+        {
+          "draw": 4,
+          "risk": 55.0,
+          "five_star_cdf": 0.03571428571428581
+        },
+        {
+          "draw": 5,
+          "risk": 54.0,
+          "five_star_cdf": 0.03571428571428581
+        },
+        {
+          "draw": 6,
+          "risk": 54.0,
+          "five_star_cdf": 0.03571428571428581
+        },
+        {
+          "draw": 7,
+          "risk": 53.0,
+          "five_star_cdf": 0.03571428571428581
+        },
+        {
+          "draw": 8,
+          "risk": 53.0,
+          "five_star_cdf": 0.03571428571428581
+        },
+        {
+          "draw": 9,
+          "risk": 53.0,
+          "five_star_cdf": 0.03571428571428581
+        },
+        {
+          "draw": 10,
+          "risk": 53.0,
+          "five_star_cdf": 0.03571428571428581
+        },
+        {
+          "draw": 11,
+          "risk": 53.0,
+          "five_star_cdf": 0.03571428571428581
+        },
+        {
+          "draw": 12,
+          "risk": 53.0,
+          "five_star_cdf": 0.03571428571428581
+        },
+        {
+          "draw": 13,
+          "risk": 52.0,
+          "five_star_cdf": 0.0542582417582419
+        },
+        {
+          "draw": 14,
+          "risk": 51.0,
+          "five_star_cdf": 0.09134615384615397
+        },
+        {
+          "draw": 15,
+          "risk": 49.0,
+          "five_star_cdf": 0.09134615384615397
+        },
+        {
+          "draw": 16,
+          "risk": 49.0,
+          "five_star_cdf": 0.09134615384615397
+        },
+        {
+          "draw": 17,
+          "risk": 49.0,
+          "five_star_cdf": 0.10989010989011005
+        },
+        {
+          "draw": 18,
+          "risk": 48.0,
+          "five_star_cdf": 0.10989010989011005
+        },
+        {
+          "draw": 19,
+          "risk": 48.0,
+          "five_star_cdf": 0.10989010989011005
+        },
+        {
+          "draw": 20,
+          "risk": 47.0,
+          "five_star_cdf": 0.10989010989011005
+        },
+        {
+          "draw": 21,
+          "risk": 46.0,
+          "five_star_cdf": 0.10989010989011005
+        },
+        {
+          "draw": 22,
+          "risk": 45.0,
+          "five_star_cdf": 0.10989010989011005
+        },
+        {
+          "draw": 23,
+          "risk": 44.0,
+          "five_star_cdf": 0.10989010989011005
+        },
+        {
+          "draw": 24,
+          "risk": 44.0,
+          "five_star_cdf": 0.1301198801198803
+        },
+        {
+          "draw": 25,
+          "risk": 43.0,
+          "five_star_cdf": 0.1301198801198803
+        },
+        {
+          "draw": 26,
+          "risk": 43.0,
+          "five_star_cdf": 0.1301198801198803
+        },
+        {
+          "draw": 27,
+          "risk": 43.0,
+          "five_star_cdf": 0.1301198801198803
+        },
+        {
+          "draw": 28,
+          "risk": 43.0,
+          "five_star_cdf": 0.1301198801198803
+        },
+        {
+          "draw": 29,
+          "risk": 43.0,
+          "five_star_cdf": 0.1301198801198803
+        },
+        {
+          "draw": 30,
+          "risk": 43.0,
+          "five_star_cdf": 0.15034965034965053
+        },
+        {
+          "draw": 31,
+          "risk": 42.0,
+          "five_star_cdf": 0.15034965034965053
+        },
+        {
+          "draw": 32,
+          "risk": 42.0,
+          "five_star_cdf": 0.15034965034965053
+        },
+        {
+          "draw": 33,
+          "risk": 42.0,
+          "five_star_cdf": 0.15034965034965053
+        },
+        {
+          "draw": 34,
+          "risk": 42.0,
+          "five_star_cdf": 0.15034965034965053
+        },
+        {
+          "draw": 35,
+          "risk": 42.0,
+          "five_star_cdf": 0.15034965034965053
+        },
+        {
+          "draw": 36,
+          "risk": 42.0,
+          "five_star_cdf": 0.15034965034965053
+        },
+        {
+          "draw": 37,
+          "risk": 42.0,
+          "five_star_cdf": 0.15034965034965053
+        },
+        {
+          "draw": 38,
+          "risk": 42.0,
+          "five_star_cdf": 0.15034965034965053
+        },
+        {
+          "draw": 39,
+          "risk": 41.0,
+          "five_star_cdf": 0.15034965034965053
+        },
+        {
+          "draw": 40,
+          "risk": 41.0,
+          "five_star_cdf": 0.15034965034965053
+        },
+        {
+          "draw": 41,
+          "risk": 41.0,
+          "five_star_cdf": 0.15034965034965053
+        },
+        {
+          "draw": 42,
+          "risk": 41.0,
+          "five_star_cdf": 0.15034965034965053
+        },
+        {
+          "draw": 43,
+          "risk": 41.0,
+          "five_star_cdf": 0.15034965034965053
+        },
+        {
+          "draw": 44,
+          "risk": 41.0,
+          "five_star_cdf": 0.15034965034965053
+        },
+        {
+          "draw": 45,
+          "risk": 41.0,
+          "five_star_cdf": 0.15034965034965053
+        },
+        {
+          "draw": 46,
+          "risk": 41.0,
+          "five_star_cdf": 0.17107282960941517
+        },
+        {
+          "draw": 47,
+          "risk": 40.0,
+          "five_star_cdf": 0.17107282960941517
+        },
+        {
+          "draw": 48,
+          "risk": 40.0,
+          "five_star_cdf": 0.17107282960941517
+        },
+        {
+          "draw": 49,
+          "risk": 39.0,
+          "five_star_cdf": 0.19232737243994302
+        },
+        {
+          "draw": 50,
+          "risk": 38.0,
+          "five_star_cdf": 0.19232737243994302
+        },
+        {
+          "draw": 51,
+          "risk": 21.0,
+          "five_star_cdf": 0.23078797375232674
+        },
+        {
+          "draw": 52,
+          "risk": 20.0,
+          "five_star_cdf": 0.23078797375232674
+        },
+        {
+          "draw": 53,
+          "risk": 20.0,
+          "five_star_cdf": 0.23078797375232674
+        },
+        {
+          "draw": 54,
+          "risk": 20.0,
+          "five_star_cdf": 0.23078797375232674
+        },
+        {
+          "draw": 55,
+          "risk": 18.0,
+          "five_star_cdf": 0.23078797375232674
+        },
+        {
+          "draw": 56,
+          "risk": 18.0,
+          "five_star_cdf": 0.23078797375232674
+        },
+        {
+          "draw": 57,
+          "risk": 18.0,
+          "five_star_cdf": 0.23078797375232674
+        },
+        {
+          "draw": 58,
+          "risk": 18.0,
+          "five_star_cdf": 0.23078797375232674
+        },
+        {
+          "draw": 59,
+          "risk": 18.0,
+          "five_star_cdf": 0.23078797375232674
+        },
+        {
+          "draw": 60,
+          "risk": 18.0,
+          "five_star_cdf": 0.23078797375232674
+        },
+        {
+          "draw": 61,
+          "risk": 18.0,
+          "five_star_cdf": 0.2735219752105308
+        },
+        {
+          "draw": 62,
+          "risk": 17.0,
+          "five_star_cdf": 0.2735219752105308
+        },
+        {
+          "draw": 63,
+          "risk": 17.0,
+          "five_star_cdf": 0.2735219752105308
+        },
+        {
+          "draw": 64,
+          "risk": 17.0,
+          "five_star_cdf": 0.31625597666873484
+        },
+        {
+          "draw": 65,
+          "risk": 16.0,
+          "five_star_cdf": 0.31625597666873484
+        },
+        {
+          "draw": 66,
+          "risk": 16.0,
+          "five_star_cdf": 0.31625597666873484
+        },
+        {
+          "draw": 67,
+          "risk": 16.0,
+          "five_star_cdf": 0.31625597666873484
+        },
+        {
+          "draw": 68,
+          "risk": 16.0,
+          "five_star_cdf": 0.3589899781269389
+        },
+        {
+          "draw": 69,
+          "risk": 15.0,
+          "five_star_cdf": 0.3589899781269389
+        },
+        {
+          "draw": 70,
+          "risk": 15.0,
+          "five_star_cdf": 0.3589899781269389
+        },
+        {
+          "draw": 71,
+          "risk": 14.0,
+          "five_star_cdf": 0.3589899781269389
+        },
+        {
+          "draw": 72,
+          "risk": 14.0,
+          "five_star_cdf": 0.3589899781269389
+        },
+        {
+          "draw": 73,
+          "risk": 14.0,
+          "five_star_cdf": 0.3589899781269389
+        },
+        {
+          "draw": 74,
+          "risk": 13.0,
+          "five_star_cdf": 0.45760690456894826
+        },
+        {
+          "draw": 75,
+          "risk": 11.0,
+          "five_star_cdf": 0.5562238310109577
+        },
+        {
+          "draw": 76,
+          "risk": 8.0,
+          "five_star_cdf": 0.5562238310109577
+        },
+        {
+          "draw": 77,
+          "risk": 8.0,
+          "five_star_cdf": 0.5562238310109577
+        },
+        {
+          "draw": 78,
+          "risk": 8.0,
+          "five_star_cdf": 0.7781119155054789
+        },
+        {
+          "draw": 79,
+          "risk": 4.0,
+          "five_star_cdf": 0.8335839366291091
+        },
+        {
+          "draw": 80,
+          "risk": 3.0,
+          "five_star_cdf": 0.9445279788763697
+        },
+        {
+          "draw": 81,
+          "risk": 1.0,
+          "five_star_cdf": 0.9445279788763697
+        },
+        {
+          "draw": 82,
+          "risk": 1.0,
+          "five_star_cdf": 1.0
+        }
+      ]
+    },
+    "standard": {
+      "sequences": 1779.0,
+      "completed": 97.0,
+      "censored": 1682.0,
+      "restricted_mean": 9.731858416161055,
+      "last_supported_draw": 10,
+      "curve": [
+        {
+          "draw": 1,
+          "risk": 1779.0,
+          "five_star_cdf": 0.006183249016301295
+        },
+        {
+          "draw": 2,
+          "risk": 1756.0,
+          "five_star_cdf": 0.013540662320850272
+        },
+        {
+          "draw": 3,
+          "risk": 1735.0,
+          "five_star_cdf": 0.022069129217211825
+        },
+        {
+          "draw": 4,
+          "risk": 1714.0,
+          "five_star_cdf": 0.024921903052634198
+        },
+        {
+          "draw": 5,
+          "risk": 1701.0,
+          "five_star_cdf": 0.03122752272719098
+        },
+        {
+          "draw": 6,
+          "risk": 1679.0,
+          "five_star_cdf": 0.03584347258912213
+        },
+        {
+          "draw": 7,
+          "risk": 1666.0,
+          "five_star_cdf": 0.039315825028777174
+        },
+        {
+          "draw": 8,
+          "risk": 1645.0,
+          "five_star_cdf": 0.04398784533258859
+        },
+        {
+          "draw": 9,
+          "risk": 1624.0,
+          "five_star_cdf": 0.05105197455426902
+        },
+        {
+          "draw": 10,
+          "risk": 1601.0,
+          "five_star_cdf": 0.05579375107117468
+        }
+      ]
+    }
+  },
+  "content": [
+    {
+      "version_id": 1,
+      "stage_id": "EXPLORATION_V1",
+      "completed": 736,
+      "week1": 277.0,
+      "fortnight": 416.0
+    },
+    {
+      "version_id": 1,
+      "stage_id": "STORY_V1",
+      "completed": 736,
+      "week1": 277.0,
+      "fortnight": 416.0
+    },
+    {
+      "version_id": 2,
+      "stage_id": "EXPLORATION_V2",
+      "completed": 878,
+      "week1": 349.0,
+      "fortnight": 484.0
+    },
+    {
+      "version_id": 2,
+      "stage_id": "STORY_V2",
+      "completed": 878,
+      "week1": 349.0,
+      "fortnight": 484.0
+    }
+  ],
+  "cohorts": [
+    {
+      "version_id": 1,
+      "channel_id": "appstore",
+      "players": 344,
+      "mature7": 344,
+      "returned7": 144.0,
+      "mature30": 344,
+      "returned30": 60.0
+    },
+    {
+      "version_id": 1,
+      "channel_id": "bilibili",
+      "players": 337,
+      "mature7": 337,
+      "returned7": 156.0,
+      "mature30": 337,
+      "returned30": 66.0
+    },
+    {
+      "version_id": 1,
+      "channel_id": "douyin_ad",
+      "players": 323,
+      "mature7": 323,
+      "returned7": 137.0,
+      "mature30": 323,
+      "returned30": 64.0
+    },
+    {
+      "version_id": 1,
+      "channel_id": "official_pc",
+      "players": 356,
+      "mature7": 356,
+      "returned7": 132.0,
+      "mature30": 356,
+      "returned30": 63.0
+    },
+    {
+      "version_id": 1,
+      "channel_id": "taptap",
+      "players": 344,
+      "mature7": 344,
+      "returned7": 145.0,
+      "mature30": 344,
+      "returned30": 92.0
+    },
+    {
+      "version_id": 2,
+      "channel_id": "appstore",
+      "players": 212,
+      "mature7": 175,
+      "returned7": 77.0,
+      "mature30": 58,
+      "returned30": 10.0
+    },
+    {
+      "version_id": 2,
+      "channel_id": "bilibili",
+      "players": 205,
+      "mature7": 162,
+      "returned7": 55.0,
+      "mature30": 61,
+      "returned30": 13.0
+    },
+    {
+      "version_id": 2,
+      "channel_id": "douyin_ad",
+      "players": 180,
+      "mature7": 156,
+      "returned7": 59.0,
+      "mature30": 48,
+      "returned30": 7.0
+    },
+    {
+      "version_id": 2,
+      "channel_id": "official_pc",
+      "players": 204,
+      "mature7": 169,
+      "returned7": 75.0,
+      "mature30": 54,
+      "returned30": 10.0
+    },
+    {
+      "version_id": 2,
+      "channel_id": "taptap",
+      "players": 207,
+      "mature7": 178,
+      "returned7": 65.0,
+      "mature30": 67,
+      "returned30": 14.0
+    }
+  ],
+  "model": {
+    "features": [
+      "online_minutes",
+      "prologue",
+      "unlocked",
+      "first_ten",
+      "d0_draws",
+      "d0_paid",
+      "domain"
+    ],
+    "splits": [
+      {
+        "start": "2026-01-01",
+        "end": "2026-01-24",
+        "players": 1272,
+        "positive": 0.5959119496855346
+      },
+      {
+        "start": "2026-02-01",
+        "end": "2026-02-11",
+        "players": 264,
+        "positive": 0.4318181818181818
+      },
+      {
+        "start": "2026-02-19",
+        "end": "2026-03-18",
+        "players": 672,
+        "positive": 0.6026785714285714
+      }
+    ],
+    "validation": [
+      {
+        "leaves": 3,
+        "validation_ap": 0.44535718626124465
+      },
+      {
+        "leaves": 7,
+        "validation_ap": 0.495105198427259
+      },
+      {
+        "leaves": 15,
+        "validation_ap": 0.4908568959088859
+      }
+    ],
+    "best_leaves": 7,
+    "scores": {
+      "常数基线": {
+        "AP": 0.6026785714285714,
+        "AUC": 0.5,
+        "Brier": 0.24068002852182543,
+        "Top20": 0.582089552238806
+      },
+      "逻辑回归": {
+        "AP": 0.6169487298697451,
+        "AUC": 0.49179266657418974,
+        "Brier": 0.24055204270997207,
+        "Top20": 0.582089552238806
+      },
+      "直方图梯度提升树": {
+        "AP": 0.6552884348484177,
+        "AUC": 0.5457622416423915,
+        "Brier": 0.2410294792000357,
+        "Top20": 0.6865671641791045
+      }
+    },
+    "importance": {
+      "online_minutes": 0.03542662815995847,
+      "prologue": -3.219566204308855e-05,
+      "unlocked": -0.001553472053503513,
+      "first_ten": 0.010314861749951665,
+      "d0_draws": 0.02408427419791519,
+      "d0_paid": 0.004234736650216275,
+      "domain": 0.0
+    }
+  }
+}

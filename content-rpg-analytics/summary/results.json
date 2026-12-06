@@ -1,0 +1,267 @@
+{
+  "quality": {
+    "counts": {
+      "ads_cohort": 168,
+      "ads_daily": 84,
+      "dws_player_day": 70840,
+      "dwd_rejects": 1858,
+      "dwd_events": 88555,
+      "ods_events": 90413,
+      "ods_players": 10080
+    },
+    "rejects": {
+      "duplicate": 1214,
+      "bad_duration": 142,
+      "invalid_refund": 142,
+      "bad_time": 76,
+      "unknown_player": 142,
+      "bad_money": 142
+    },
+    "cross_day": 30137,
+    "delayed_clean": 3021,
+    "adjacent_inversions": 45104
+  },
+  "cohorts": {
+    "Android 上线前": {
+      "n": 1085,
+      "d1": 0.5087557603686635,
+      "d7": 0.28110599078341014,
+      "tutorial": 0.6460829493087558,
+      "crash": 0.04423963133640553
+    },
+    "Android 上线后": {
+      "n": 1075,
+      "d1": 0.34418604651162793,
+      "d7": 0.21302325581395348,
+      "tutorial": 0.40930232558139534,
+      "crash": 0.373953488372093
+    },
+    "iOS 上线前": {
+      "n": 595,
+      "d1": 0.5327731092436975,
+      "d7": 0.3949579831932773,
+      "tutorial": 0.6403361344537815,
+      "crash": 0.043697478991596636
+    },
+    "iOS 上线后": {
+      "n": 605,
+      "d1": 0.5024793388429752,
+      "d7": 0.35537190082644626,
+      "tutorial": 0.631404958677686,
+      "crash": 0.049586776859504134
+    }
+  },
+  "periods": {
+    "上线前14天": {
+      "dau": 1013.0714285714286,
+      "gross": 76928.0,
+      "refund": 3792.0,
+      "net": 73136.0,
+      "arpu": 5.156595924698583,
+      "pay_rate": 0.08587745892970458,
+      "refund_rate": 0.04929284525790349
+    },
+    "上线后14天": {
+      "dau": 889.3571428571429,
+      "gross": 51186.0,
+      "refund": 4580.0,
+      "net": 46606.0,
+      "arpu": 3.7431531603887236,
+      "pay_rate": 0.06409123765159425,
+      "refund_rate": 0.0894775915289337
+    }
+  },
+  "model": {
+    "splits": [
+      {
+        "start": "2026-01-01",
+        "end": "2026-01-28",
+        "n": 3360,
+        "positive": 0.6511904761904762
+      },
+      {
+        "start": "2026-02-05",
+        "end": "2026-02-18",
+        "n": 1680,
+        "positive": 0.7178571428571429
+      },
+      {
+        "start": "2026-02-26",
+        "end": "2026-03-18",
+        "n": 2520,
+        "positive": 0.7146825396825397
+      }
+    ],
+    "scores": {
+      "常数基线": {
+        "AP": 0.7146825396825397,
+        "ROC AUC": 0.5,
+        "Brier": 0.20561460695389272,
+        "Top20 hit rate": 0.6944444444444444
+      },
+      "逻辑回归": {
+        "AP": 0.7886305131098408,
+        "ROC AUC": 0.6307533521401725,
+        "Brier": 0.1964885471871252,
+        "Top20 hit rate": 0.8333333333333334
+      },
+      "随机森林": {
+        "AP": 0.7935823241925544,
+        "ROC AUC": 0.6265040516047722,
+        "Brier": 0.19721516335543446,
+        "Top20 hit rate": 0.8392857142857143
+      }
+    },
+    "best": {
+      "max_depth": 4,
+      "min_samples_leaf": 88,
+      "max_features": 0.839196365086843
+    },
+    "val_ap": 0.814732154198394,
+    "trials": [
+      {
+        "params": {
+          "max_depth": 4,
+          "min_samples_leaf": 88,
+          "max_features": 0.839196365086843
+        },
+        "ap": 0.814732154198394
+      },
+      {
+        "params": {
+          "max_depth": 6,
+          "min_samples_leaf": 11,
+          "max_features": 0.49359671220172163
+        },
+        "ap": 0.8052245079162581
+      },
+      {
+        "params": {
+          "max_depth": 2,
+          "min_samples_leaf": 71,
+          "max_features": 0.7606690070459252
+        },
+        "ap": 0.8085715171377159
+      },
+      {
+        "params": {
+          "max_depth": 7,
+          "min_samples_leaf": 8,
+          "max_features": 0.9819459112971965
+        },
+        "ap": 0.7998685515068445
+      },
+      {
+        "params": {
+          "max_depth": 8,
+          "min_samples_leaf": 13,
+          "max_features": 0.5090949803242604
+        },
+        "ap": 0.8007842418608488
+      },
+      {
+        "params": {
+          "max_depth": 6,
+          "min_samples_leaf": 37,
+          "max_features": 0.9925480827190052
+        },
+        "ap": 0.8091714089883211
+      },
+      {
+        "params": {
+          "max_depth": 2,
+          "min_samples_leaf": 8,
+          "max_features": 0.7302653390042178
+        },
+        "ap": 0.8081350722306362
+      },
+      {
+        "params": {
+          "max_depth": 6,
+          "min_samples_leaf": 58,
+          "max_features": 0.7327286531990177
+        },
+        "ap": 0.8096536800555914
+      },
+      {
+        "params": {
+          "max_depth": 3,
+          "min_samples_leaf": 24,
+          "max_features": 0.7141326606270944
+        },
+        "ap": 0.8106222219217853
+      },
+      {
+        "params": {
+          "max_depth": 6,
+          "min_samples_leaf": 75,
+          "max_features": 0.45336035773714534
+        },
+        "ap": 0.8109909757696145
+      },
+      {
+        "params": {
+          "max_depth": 9,
+          "min_samples_leaf": 76,
+          "max_features": 0.896907361929226
+        },
+        "ap": 0.8131844839247034
+      },
+      {
+        "params": {
+          "max_depth": 5,
+          "min_samples_leaf": 91,
+          "max_features": 0.8707539468677484
+        },
+        "ap": 0.8129941645834928
+      },
+      {
+        "params": {
+          "max_depth": 9,
+          "min_samples_leaf": 66,
+          "max_features": 0.7426102876949272
+        },
+        "ap": 0.8112419855800534
+      },
+      {
+        "params": {
+          "max_depth": 9,
+          "min_samples_leaf": 36,
+          "max_features": 0.9132770010325132
+        },
+        "ap": 0.8078399028326259
+      },
+      {
+        "params": {
+          "max_depth": 5,
+          "min_samples_leaf": 39,
+          "max_features": 0.855865225690147
+        },
+        "ap": 0.8127882693853701
+      },
+      {
+        "params": {
+          "max_depth": 6,
+          "min_samples_leaf": 72,
+          "max_features": 0.9956185842406688
+        },
+        "ap": 0.8117820080612022
+      }
+    ],
+    "importance": {
+      "minutes": 0.06562506061004257,
+      "tutorial": 0.00565381933505453,
+      "story": -0.00035766894606956146,
+      "crash": -0.0005301818414438914,
+      "android": 0.0018975259474328376
+    },
+    "logit_coef": {
+      "minutes": -0.43154431367798207,
+      "tutorial": -0.17586566839303366,
+      "story": 0.057759054607168646,
+      "crash": 0.018779378386344952,
+      "android": 0.11075751290115997
+    },
+    "late_d0_events": 710
+  }
+}

@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.pytest_cache/
+local/
+*.csv
+*.parquet
+*.sql.gz
+*.log
+*.inspect.ndjson

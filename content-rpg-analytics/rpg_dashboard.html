@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RPG 经营分析看板</title>
+<style>
+:root{--ink:#17283e;--muted:#53677b;--line:#dce6ee;--bg:#edf3f8;--nav:#13263b;--blue:#176e9b;--teal:#237d73;--gold:#aa6228;--paper:#fff}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 "Segoe UI","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}button,select{font:inherit}a{color:inherit}aside.sidebar{position:fixed;inset:0 auto 0 0;width:218px;background:var(--nav);color:#d6e4f0;padding:32px 22px}.brand{color:white;font-size:19px;font-weight:750;line-height:1.25}.sub{color:#a9bdd1;margin-top:10px;font-size:12px}.nav{display:grid;gap:4px;margin-top:36px}.nav a{padding:10px 12px;text-decoration:none;border-radius:6px}.nav a:hover,.nav a:focus-visible{background:#284562;color:white}.side-note{position:absolute;bottom:28px;font-size:12px;color:#b4c7d9}main{margin-left:218px;max-width:1700px;padding:29px clamp(20px,3vw,48px) 40px}header{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;margin-bottom:22px;flex-wrap:wrap}h1{font-size:clamp(25px,3vw,38px);line-height:1.25;margin:2px 0 5px;letter-spacing:-.025em}h2{font-size:22px;margin:0 0 12px}h3{font-size:16px;margin:0 0 8px}p{margin:5px 0;color:var(--muted)}.filter{display:flex;gap:8px;align-items:center;color:var(--muted);font-size:13px}select{border:1px solid #b8cbd9;background:white;color:var(--ink);padding:8px 11px;border-radius:6px}.section{margin:0 0 26px;scroll-margin-top:16px}.kpis,.grid2{display:grid;gap:12px}.kpis{grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:13px}.grid2{grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:12px}.card,.panel{background:var(--paper);border:1px solid var(--line);border-radius:10px;min-width:0}.card{padding:14px 16px}.metric{font-weight:720;font-size:clamp(22px,2.6vw,32px);line-height:1.35}.label,.comparison,.note{font-size:12px;color:var(--muted)}.comparison{min-height:18px}.panel{padding:16px 18px;margin-bottom:12px}.grid2>.panel{margin-bottom:0}.banner{border-left:4px solid var(--blue);padding:10px 13px;background:#e4eff7;margin:4px 0 12px;color:#223d55;font-size:14px}.svg-chart{display:block;width:100%;overflow:visible;max-height:270px}.chart-value{min-height:24px;margin:2px 0;font-size:12px;color:var(--muted)}.table{overflow:auto}table{width:100%;border-collapse:collapse;font-size:13px;white-space:nowrap}th,td{padding:8px 9px;border-bottom:1px solid var(--line);text-align:right}th{background:#f2f6fa;font-weight:650;color:#43586d}th:first-child,td:first-child{text-align:left}.watch{color:#8e4e20;font-weight:650}.ok{color:#186b61}.bars{display:grid;gap:12px;margin:10px 0}.bar-row{display:grid;grid-template-columns:minmax(76px,1fr) minmax(76px,3fr) 54px;align-items:center;gap:8px;font-size:12px}.track{height:8px;background:#e6eef5;border-radius:20px;overflow:hidden}.fill{height:100%;background:var(--teal);border-radius:20px}.pill{display:inline-block;font-size:12px;border-radius:20px;padding:3px 9px;background:#eaf1f6;color:#334d65}.footer{color:var(--muted);font-size:12px;margin-top:12px}
+@media(max-width:1100px){aside.sidebar{width:174px;padding:24px 14px}main{margin-left:174px}.card{padding:10px}.panel{padding:14px}}@media(max-width:780px){aside.sidebar{position:static;width:auto;padding:14px 18px}.nav{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.nav a{font-size:12px;padding:4px 7px}.side-note,.sub{display:none}main{margin:0;padding:18px 13px}.grid2{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}@media print{aside.sidebar,.filter{display:none}main{margin:0;padding:0}.panel,.card{break-inside:avoid}}
+</style></head>
+<body><aside class="sidebar"><div class="brand">内容向 RPG</div><div class="sub">经营分析看板</div><nav class="nav" aria-label="看板导航"><a href="#overview">经营概览</a><a href="#commerce">卡池与经济</a><a href="#retention">留存与内容</a><a href="#model">预测与质量</a></nav><div class="side-note">V2 合成数仓<br>北京时间 UTC+8</div></aside>
+<main><header><div><h1>版本经营分析</h1><p id="scope" aria-live="polite"></p></div><label class="filter" for="version">统计版本 <select id="version"><option value="all">全周期</option><option value="1">版本 1</option><option value="2">版本 2</option></select></label></header>
+<section id="overview" class="section"><h2>经营概览</h2><div id="headline" class="banner"></div><div id="kpis" class="kpis"></div><div class="grid2"><div class="panel"><h3>日活跃用户</h3><div id="dau"></div></div><div class="panel"><h3>成功充值流水 · 元</h3><div id="sales"></div></div></div><div class="panel"><h3>版本内阶段对比</h3><div id="phases"></div></div></section>
+<section id="commerce" class="section"><h2>卡池与经济</h2><div class="panel"><h3>限定卡池前 72 小时表现</h3><p class="note">实付成功订单与有效抽卡分别统计。两项占比均在 60%–75% 时标记为达标。</p><div id="pools"></div></div><div class="grid2"><div class="panel"><h3>免费与付费抽卡</h3><div id="mix"></div><h3>免费硬通货产销</h3><div id="economy"></div></div><div class="panel"><h3>限定角色池累计出金率 <span class="pill">全周期</span></h3><div id="pity"></div><p class="note">Kaplan–Meier 估计。未出五星的序列按最后一抽右删失，停止抽卡可能与消费意愿及保底进度有关。</p></div></div></section>
+<section id="retention" class="section"><h2>留存与内容</h2><div class="grid2"><div class="panel"><h3>成熟注册队列留存</h3><div id="retention-bars"></div><p class="note">按同一注册日的第 1、7、30 个自然日观察回访，各指标使用自身已成熟分母。</p></div><div class="panel"><h3>新手累计转化 <span class="pill">全周期</span></h3><div id="funnel"></div></div></div><div class="panel"><h3>按渠道拆分</h3><div id="channels"></div></div><div class="grid2"><div class="panel"><h3>主线与探索消耗</h3><div id="content"></div><p class="note">7 日、14 日占比以最终完成者为分母。</p></div><div class="panel"><h3>周期性高难挑战</h3><div id="abyss"></div><p class="note">末 48 小时占比以该期挑战次数为分母。</p></div></div></section>
+<section id="model" class="section"><h2>预测与质量 <span class="pill">全周期</span></h2><div class="grid2"><div class="panel"><h3>D7 未回访模型 · 时间留出测试</h3><div id="models"></div><p id="model-note" class="note"></p></div><div class="panel"><h3>数据发布检查</h3><div id="quality"></div><p class="note">涵盖主键、外键、账务连续性、日末余额、保底、时序及四项额外核对。</p></div></div></section>
+<div class="footer">数据源为本地 RPG v2 已校验聚合结果。金额为人民币，原始玩家明细留在 MySQL。</div></main>
+<script type="application/json" id="payload">__RPG_PAYLOAD__</script><script>
+"use strict";
+const {base:B,business:A}=JSON.parse(document.querySelector("#payload").textContent);
+const by=id=>document.getElementById(id), set=(id,html)=>{by(id).innerHTML=html};
+const sum=(a,k)=>a.reduce((t,r)=>t+Number(r[k]??0),0);
+const n=(v,d=0)=>Number(v).toLocaleString("zh-CN",{minimumFractionDigits:d,maximumFractionDigits:d});
+const pct=v=>v==null?"—":n(v*100,1)+"%";
+const safe=v=>String(v??"—").replace(/[&<>"']/g,x=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[x]));
+const money=x=>"¥"+n(x);
+const table=(head,rows)=>'<div class="table"><table><thead><tr>'+head.map(h=>'<th scope="col">'+safe(h)+'</th>').join("")+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(c=>Array.isArray(c)?'<td class="'+c[1]+'">'+safe(c[0])+'</td>':'<td>'+safe(c)+'</td>').join("")+'</tr>').join("")+'</tbody></table></div>';
+const bars=rows=>'<div class="bars">'+rows.map(([key,val])=>'<div class="bar-row"><span>'+safe(key)+'</span><div class="track"><div class="fill" style="width:'+Math.max(0,Math.min(100,(val??0)*100))+'%"></div></div><strong>'+pct(val)+'</strong></div>').join("")+'</div>';
+function chart(id,points,format,opts={}){
+ const W=560,H=197,L=57,R=13,T=13,D=32, ys=opts.max??Math.max(1,...points.map(q=>q.v))*1.12;
+ const x=i=>L+i*(W-L-R)/Math.max(1,points.length-1), y=v=>T+(H-D-T)*(1-v/ys);
+ const grid=[0,.25,.5,.75,1].map(k=>'<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y(k*ys)+'" y2="'+y(k*ys)+'" stroke="#dfebf3"/><text x="'+(L-6)+'" text-anchor="end" y="'+(y(k*ys)+4)+'">'+safe(format(k*ys))+'</text>').join("");
+ const ticks=[...new Set([0,Math.round((points.length-1)/3),Math.round(2*(points.length-1)/3),points.length-1])].map(i=>'<text x="'+x(i)+'" y="'+(H-9)+'" text-anchor="'+(i===0?"start":i===points.length-1?"end":"middle")+'">'+safe(points[i].label)+'</text>').join("");
+ const pulse=points.map((p,i)=>p.pulse?'<line x1="'+x(i)+'" x2="'+x(i)+'" y1="'+T+'" y2="'+(H-D)+'" stroke="#aa6228" opacity=".65" stroke-dasharray="4 4"/>':"").join("");
+ const vertices=points.map((p,i)=>x(i).toFixed(1)+","+y(p.v).toFixed(1)).join(" ");
+ const marks=points.map((p,i)=>'<circle cx="'+x(i)+'" cy="'+y(p.v)+'" r="3" fill="#176e9b" data-point="'+i+'" tabindex="'+(i===0?0:-1)+'"><title>'+safe(p.label+" "+format(p.v))+'</title></circle>').join("");
+ const area='M'+L+','+(H-D)+' L'+vertices.replaceAll(' ',' L')+' L'+x(points.length-1)+','+(H-D)+'Z';
+ set(id,'<svg class="svg-chart" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+safe(opts.title??id)+'"><g fill="#53677b" font-size="11">'+grid+ticks+'</g>'+pulse+'<path d="'+area+'" fill="#dceef7" opacity=".7"/><polyline fill="none" stroke="#176e9b" stroke-width="2.5" points="'+vertices+'"/>'+marks+'</svg><p class="chart-value" aria-live="polite">'+safe(opts.note??"悬停查看单点")+'</p>');
+ by(id).querySelectorAll("[data-point]").forEach(el=>{
+  const i=Number(el.dataset.point), show=()=>{by(id).querySelector(".chart-value").textContent=points[i].label+" · "+format(points[i].v)};
+  el.addEventListener("mouseenter",show);el.addEventListener("focus",show);
+  el.addEventListener("keydown",e=>{if(["ArrowLeft","ArrowRight"].includes(e.key)){e.preventDefault();const target=by(id).querySelector('[data-point="'+Math.max(0,Math.min(points.length-1,i+(e.key==="ArrowRight"?1:-1)))+'"]');target.focus()}});
+ });
+}
+const dates=B.daily;
+function versionStats(v){
+ const d=dates.slice((v-1)*42,v*42),snap=B.version_pur.find(x=>x.version_id===v);
+ return {dau:sum(d,"dau")/d.length,revenue:sum(d,"gross_rmb"),draws:sum(d,"draws"),pur:snap.pur,payers:snap.payers,active:snap.active_users};
+}
+const first=versionStats(1), second=versionStats(2);
+function render(){
+ const v=by("version").value, all=v==="all", matches=x=>all||x===Number(v);
+ const d=dates.filter((x,i)=>matches(Math.floor(i/42)+1)), thisV=all?null:versionStats(Number(v));
+ const relative=(a,b)=>(b/a-1), diff=(a,b)=>((b/a-1)>=0?"+":"")+pct(relative(a,b));
+ by("scope").textContent=d[0].dt+" 至 "+d.at(-1).dt+" · "+d.length+" 天 · 模拟数据";
+ by("headline").textContent=all||v==="2"
+  ?"版本 2 较版本 1：成功流水 "+diff(first.revenue,second.revenue)+"，日均 DAU "+diff(first.dau,second.dau)+"，版本付费率从 "+pct(first.pur)+" 降至 "+pct(second.pur)+"。"
+  :"当前查看版本 1。上半与下半卡池相隔 21 天，可用图中虚线对齐两个开池节点。";
+ const cards=[
+ ["成功充值流水",money(sum(d,"gross_rmb")),v==="2"?diff(first.revenue,second.revenue)+" 较版本 1":"SUCCESS 订单金额"],
+ ["日均 DAU",n(sum(d,"dau")/d.length,1),v==="2"?diff(first.dau,second.dau)+" 较版本 1":"每日有效登录去重后取均值"],
+ ["版本付费渗透率",thisV?pct(thisV.pur):pct(first.pur)+" → "+pct(second.pur),thisV?n(thisV.payers)+" 付费／"+n(thisV.active)+" 活跃":"分别按每个版本去重"],
+ ["有效抽卡量",n(sum(d,"draws")),v==="2"?diff(first.draws,second.draws)+" 较版本 1":"十连拆成单抽计数"]];
+ set("kpis",cards.map(([label,value,comparison])=>'<div class="card"><div class="label">'+safe(label)+'</div><div class="metric">'+safe(value)+'</div><div class="comparison">'+safe(comparison)+'</div></div>').join(""));
+ for(const [id,key,title] of [["dau","dau","日活跃用户"],["sales","gross_rmb","日成功充值流水"]]){
+  chart(id,d.map((g,i)=>({v:g[key],label:g.dt.slice(5),pulse:i%21===0})),n,{title,note:"竖虚线为卡池开启日 · 悬停查看单点"});
+ }
+ set("phases",table(["版本阶段","版本","日均 DAU","抽卡量","成功充值"],A.phases.filter(r=>matches(r.version)).map(r=>[r.phase,r.version,n(r.mean_dau,1),n(r.draws),money(r.gross_rmb)])));
+ const pools=B.pools.filter(r=>r.pool_type!=="standard"&&matches(r.pool_id<20260120?1:2));
+ set("pools",table(["限定池","成功流水","抽卡量","前三日流水占比","前三日抽数占比","模拟区间"],pools.map(r=>{
+  const ok=[r.launch_revenue_share,r.launch_draw_share].every(x=>x>=.6&&x<=.75);
+  return [r.pool_name.replace("limited_char","角色池").replace("limited_weapon","武器池"),money(r.gross_rmb),n(r.draws),pct(r.launch_revenue_share),pct(r.launch_draw_share),[ok?"达标":"超出范围",ok?"ok":"watch"]];
+ })));
+ const share=sum(d,"free_draws")/sum(d,"draws");
+ set("mix",bars([["免费资源",share],["付费资源",1-share]]));
+ set("economy",table(["版本","产出","消耗","产销比"],B.economy.filter(r=>matches(r.version_id)).map(r=>["V"+r.version_id,n(r.produced),n(r.spent),n(r.produced/r.spent,3)])));
+ const cohorts=B.retention.filter((r,i)=>matches(Math.floor(i/42)+1));
+ const windows=[1,7,30].map(i=>{const selected=cohorts.filter(r=>r["d"+i]!=null);const m=sum(selected,"new_users");return [i,m,m?sum(selected,"d"+i)/m:null]});
+ set("retention-bars",bars(windows.map(([i,m,r])=>["D"+i+" · "+n(m)+" 人",r])));
+ set("channels",table(["渠道","版本","注册","D7 成熟","D7 留存","D30 成熟","D30 留存"],A.cohorts.filter(r=>matches(r.version_id)).map(r=>[r.channel_id,r.version_id,n(r.players),n(r.mature7),pct(r.mature7?r.returned7/r.mature7:null),n(r.mature30),pct(r.mature30?r.returned30/r.mature30:null)])));
+ set("content",table(["内容节点","完成人数","7 日内","14 日内"],A.content.filter(r=>matches(r.version_id)).map(r=>[r.stage_id,n(r.completed),pct(r.week1/r.completed),pct(r.fortnight/r.completed)])));
+ set("abyss",table(["挑战期","参与人数","满星率","末 48h","平均重开"],B.abyss.filter(r=>matches(Number(r.stage_id.split("_")[1])<=3?1:2)).map(r=>[r.stage_id,n(r.players),pct(r.full_star_users/r.players),pct(r.last_48h/r.attempts),n(r.mean_retries,1)])));
+}
+const fm=Object.fromEntries(B.funnel.map(r=>[r.stage,r.users]));
+set("funnel",bars([["下载安装","INSTALL"],["创角","CREATE"],["完成序章","PROLOGUE"],["解锁抽卡","UNLOCK"],["首次十连","FIRST_TEN"],["次日回访","D1_RETURN"]].map(([a,b])=>[a,fm[b]/fm.INSTALL])));
+const kr=A.survival.limited_char;
+chart("pity",kr.curve.map(r=>({v:r.five_star_cdf,label:r.draw+" 抽"})),pct,{max:1,title:"限定角色池累计出金率",note:"有观测支撑的前 "+kr.last_supported_draw+" 抽 · 受限平均 "+n(kr.restricted_mean,1)+" 抽"});
+set("models",table(["模型","AP","AUC","Brier","Top 20% 命中"],Object.entries(A.model.scores).map(([name,m])=>[name,n(m.AP,3),n(m.AUC,3),n(m.Brier,3),pct(m.Top20)])));
+const test=A.model.splits.at(-1);
+by("model-note").textContent="测试 "+n(test.players)+" 人，"+test.start+" 至 "+test.end+" 注册。当前 AUC 接近 0.5，个体区分能力有限。";
+set("quality",table(["检查项","结果"],[["自动发布检查",Object.values(B.qa).filter(v=>v===0).length+" / "+Object.keys(B.qa).length+" 项零违规"],["拒收记录",n(B.counts.dwd_rejects)],["修复会话",n(B.repairs)],["隔离账号",n(B.counts.dwd_risk_blacklist)]]));
+by("version").addEventListener("change",render);render();
+</script></body></html>

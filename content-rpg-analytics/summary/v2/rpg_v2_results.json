@@ -1,0 +1,1873 @@
+{
+  "counts": {
+    "dim_user_info": 2712,
+    "dim_item_config": 21,
+    "dim_gacha_pool": 9,
+    "dws_user_daily_snapshot": 144144,
+    "dws_user_character_snapshot": 276211,
+    "dwd_rejects": 3556,
+    "dwd_risk_blacklist": 3,
+    "ads_daily": 84,
+    "ads_pool": 9,
+    "ads_retention": 84,
+    "dwd_login_log": 40805,
+    "ods_login_log": 41404,
+    "dwd_recharge_order": 1480,
+    "ods_recharge_order": 1495,
+    "dwd_gacha_detail": 121280,
+    "ods_gacha_detail": 122458,
+    "dwd_resource_flow": 159580,
+    "ods_resource_flow": 161130,
+    "dwd_quest_battle_log": 9558,
+    "ods_quest_battle_log": 9652,
+    "dwd_onboarding": 12305,
+    "ods_onboarding": 12425
+  },
+  "qa": {
+    "primary_key_violations": 0,
+    "foreign_key_violations": 0,
+    "ledger_chain_violations": 0,
+    "snapshot_balance_violations": 0,
+    "pity_violations": 0,
+    "timing_violations": 0,
+    "first_pay_violations": 0,
+    "recharge_reconciliation_violations": 0,
+    "draw_reconciliation_violations": 0,
+    "lineup_violations": 0
+  },
+  "risk": [
+    {
+      "reason": "internal",
+      "accounts": 1
+    },
+    {
+      "reason": "login_frequency",
+      "accounts": 1
+    },
+    {
+      "reason": "speed_clear",
+      "accounts": 1
+    }
+  ],
+  "repairs": 194,
+  "segments": [
+    {
+      "payer_segment": "non_payer",
+      "users": 2276
+    },
+    {
+      "payer_segment": "minnow",
+      "users": 322
+    },
+    {
+      "payer_segment": "dolphin",
+      "users": 79
+    },
+    {
+      "payer_segment": "whale",
+      "users": 35
+    }
+  ],
+  "funnel": [
+    {
+      "stage": "CREATE",
+      "users": 2712
+    },
+    {
+      "stage": "D1_RETURN",
+      "users": 1215
+    },
+    {
+      "stage": "FIRST_TEN",
+      "users": 1690
+    },
+    {
+      "stage": "INSTALL",
+      "users": 2712
+    },
+    {
+      "stage": "PROLOGUE",
+      "users": 2129
+    },
+    {
+      "stage": "UNLOCK",
+      "users": 1847
+    }
+  ],
+  "daily": [
+    {
+      "dt": "2026-01-01",
+      "dau": 720,
+      "gross_rmb": 10770.0,
+      "payers": 41,
+      "draws": 8170,
+      "free_draws": 8020,
+      "five_stars": 52
+    },
+    {
+      "dt": "2026-01-02",
+      "dau": 350,
+      "gross_rmb": 5658.0,
+      "payers": 16,
+      "draws": 1790,
+      "free_draws": 1660,
+      "five_stars": 11
+    },
+    {
+      "dt": "2026-01-03",
+      "dau": 697,
+      "gross_rmb": 16026.0,
+      "payers": 51,
+      "draws": 3400,
+      "free_draws": 3150,
+      "five_stars": 18
+    },
+    {
+      "dt": "2026-01-04",
+      "dau": 440,
+      "gross_rmb": 60.0,
+      "payers": 2,
+      "draws": 270,
+      "free_draws": 270,
+      "five_stars": 1
+    },
+    {
+      "dt": "2026-01-05",
+      "dau": 389,
+      "gross_rmb": 228.0,
+      "payers": 2,
+      "draws": 230,
+      "free_draws": 220,
+      "five_stars": 2
+    },
+    {
+      "dt": "2026-01-06",
+      "dau": 366,
+      "gross_rmb": 0.0,
+      "payers": 0,
+      "draws": 150,
+      "free_draws": 150,
+      "five_stars": 1
+    },
+    {
+      "dt": "2026-01-07",
+      "dau": 363,
+      "gross_rmb": 0.0,
+      "payers": 0,
+      "draws": 260,
+      "free_draws": 260,
+      "five_stars": 1
+    },
+    {
+      "dt": "2026-01-08",
+      "dau": 355,
+      "gross_rmb": 318.0,
+      "payers": 5,
+      "draws": 540,
+      "free_draws": 530,
+      "five_stars": 5
+    },
+    {
+      "dt": "2026-01-09",
+      "dau": 331,
+      "gross_rmb": 198.0,
+      "payers": 1,
+      "draws": 410,
+      "free_draws": 410,
+      "five_stars": 2
+    },
+    {
+      "dt": "2026-01-10",
+      "dau": 378,
+      "gross_rmb": 60.0,
+      "payers": 2,
+      "draws": 410,
+      "free_draws": 410,
+      "five_stars": 1
+    },
+    {
+      "dt": "2026-01-11",
+      "dau": 383,
+      "gross_rmb": 654.0,
+      "payers": 5,
+      "draws": 440,
+      "free_draws": 410,
+      "five_stars": 2
+    },
+    {
+      "dt": "2026-01-12",
+      "dau": 302,
+      "gross_rmb": 258.0,
+      "payers": 3,
+      "draws": 370,
+      "free_draws": 360,
+      "five_stars": 4
+    },
+    {
+      "dt": "2026-01-13",
+      "dau": 457,
+      "gross_rmb": 198.0,
+      "payers": 1,
+      "draws": 510,
+      "free_draws": 500,
+      "five_stars": 4
+    },
+    {
+      "dt": "2026-01-14",
+      "dau": 485,
+      "gross_rmb": 288.0,
+      "payers": 4,
+      "draws": 380,
+      "free_draws": 380,
+      "five_stars": 4
+    },
+    {
+      "dt": "2026-01-15",
+      "dau": 346,
+      "gross_rmb": 3510.0,
+      "payers": 10,
+      "draws": 710,
+      "free_draws": 610,
+      "five_stars": 8
+    },
+    {
+      "dt": "2026-01-16",
+      "dau": 340,
+      "gross_rmb": 318.0,
+      "payers": 5,
+      "draws": 710,
+      "free_draws": 700,
+      "five_stars": 4
+    },
+    {
+      "dt": "2026-01-17",
+      "dau": 361,
+      "gross_rmb": 4746.0,
+      "payers": 8,
+      "draws": 610,
+      "free_draws": 610,
+      "five_stars": 6
+    },
+    {
+      "dt": "2026-01-18",
+      "dau": 358,
+      "gross_rmb": 3456.0,
+      "payers": 13,
+      "draws": 1030,
+      "free_draws": 910,
+      "five_stars": 7
+    },
+    {
+      "dt": "2026-01-19",
+      "dau": 327,
+      "gross_rmb": 864.0,
+      "payers": 12,
+      "draws": 900,
+      "free_draws": 880,
+      "five_stars": 7
+    },
+    {
+      "dt": "2026-01-20",
+      "dau": 322,
+      "gross_rmb": 7518.0,
+      "payers": 15,
+      "draws": 1140,
+      "free_draws": 940,
+      "five_stars": 10
+    },
+    {
+      "dt": "2026-01-21",
+      "dau": 342,
+      "gross_rmb": 936.0,
+      "payers": 20,
+      "draws": 1270,
+      "free_draws": 1250,
+      "five_stars": 6
+    },
+    {
+      "dt": "2026-01-22",
+      "dau": 847,
+      "gross_rmb": 21696.0,
+      "payers": 76,
+      "draws": 5990,
+      "free_draws": 5580,
+      "five_stars": 42
+    },
+    {
+      "dt": "2026-01-23",
+      "dau": 673,
+      "gross_rmb": 16740.0,
+      "payers": 59,
+      "draws": 4840,
+      "free_draws": 4370,
+      "five_stars": 40
+    },
+    {
+      "dt": "2026-01-24",
+      "dau": 517,
+      "gross_rmb": 6312.0,
+      "payers": 53,
+      "draws": 4000,
+      "free_draws": 3820,
+      "five_stars": 26
+    },
+    {
+      "dt": "2026-01-25",
+      "dau": 363,
+      "gross_rmb": 30.0,
+      "payers": 1,
+      "draws": 250,
+      "free_draws": 250,
+      "five_stars": 3
+    },
+    {
+      "dt": "2026-01-26",
+      "dau": 315,
+      "gross_rmb": 258.0,
+      "payers": 3,
+      "draws": 540,
+      "free_draws": 530,
+      "five_stars": 5
+    },
+    {
+      "dt": "2026-01-27",
+      "dau": 517,
+      "gross_rmb": 120.0,
+      "payers": 4,
+      "draws": 470,
+      "free_draws": 470,
+      "five_stars": 3
+    },
+    {
+      "dt": "2026-01-28",
+      "dau": 527,
+      "gross_rmb": 0.0,
+      "payers": 0,
+      "draws": 320,
+      "free_draws": 320,
+      "five_stars": 3
+    },
+    {
+      "dt": "2026-01-29",
+      "dau": 303,
+      "gross_rmb": 348.0,
+      "payers": 6,
+      "draws": 310,
+      "free_draws": 310,
+      "five_stars": 0
+    },
+    {
+      "dt": "2026-01-30",
+      "dau": 331,
+      "gross_rmb": 318.0,
+      "payers": 5,
+      "draws": 540,
+      "free_draws": 530,
+      "five_stars": 2
+    },
+    {
+      "dt": "2026-01-31",
+      "dau": 341,
+      "gross_rmb": 3390.0,
+      "payers": 6,
+      "draws": 360,
+      "free_draws": 360,
+      "five_stars": 4
+    },
+    {
+      "dt": "2026-02-01",
+      "dau": 356,
+      "gross_rmb": 378.0,
+      "payers": 7,
+      "draws": 530,
+      "free_draws": 520,
+      "five_stars": 7
+    },
+    {
+      "dt": "2026-02-02",
+      "dau": 300,
+      "gross_rmb": 546.0,
+      "payers": 7,
+      "draws": 560,
+      "free_draws": 540,
+      "five_stars": 3
+    },
+    {
+      "dt": "2026-02-03",
+      "dau": 311,
+      "gross_rmb": 4098.0,
+      "payers": 8,
+      "draws": 790,
+      "free_draws": 690,
+      "five_stars": 7
+    },
+    {
+      "dt": "2026-02-04",
+      "dau": 307,
+      "gross_rmb": 90.0,
+      "payers": 3,
+      "draws": 470,
+      "free_draws": 470,
+      "five_stars": 1
+    },
+    {
+      "dt": "2026-02-05",
+      "dau": 319,
+      "gross_rmb": 726.0,
+      "payers": 13,
+      "draws": 730,
+      "free_draws": 710,
+      "five_stars": 1
+    },
+    {
+      "dt": "2026-02-06",
+      "dau": 318,
+      "gross_rmb": 4854.0,
+      "payers": 6,
+      "draws": 630,
+      "free_draws": 620,
+      "five_stars": 6
+    },
+    {
+      "dt": "2026-02-07",
+      "dau": 372,
+      "gross_rmb": 9288.0,
+      "payers": 14,
+      "draws": 930,
+      "free_draws": 700,
+      "five_stars": 11
+    },
+    {
+      "dt": "2026-02-08",
+      "dau": 383,
+      "gross_rmb": 240.0,
+      "payers": 8,
+      "draws": 700,
+      "free_draws": 700,
+      "five_stars": 1
+    },
+    {
+      "dt": "2026-02-09",
+      "dau": 337,
+      "gross_rmb": 5142.0,
+      "payers": 10,
+      "draws": 990,
+      "free_draws": 980,
+      "five_stars": 9
+    },
+    {
+      "dt": "2026-02-10",
+      "dau": 580,
+      "gross_rmb": 240.0,
+      "payers": 8,
+      "draws": 750,
+      "free_draws": 750,
+      "five_stars": 2
+    },
+    {
+      "dt": "2026-02-11",
+      "dau": 624,
+      "gross_rmb": 9660.0,
+      "payers": 16,
+      "draws": 1170,
+      "free_draws": 970,
+      "five_stars": 11
+    },
+    {
+      "dt": "2026-02-12",
+      "dau": 1252,
+      "gross_rmb": 35766.0,
+      "payers": 116,
+      "draws": 8540,
+      "free_draws": 7920,
+      "five_stars": 83
+    },
+    {
+      "dt": "2026-02-13",
+      "dau": 1041,
+      "gross_rmb": 14190.0,
+      "payers": 84,
+      "draws": 6540,
+      "free_draws": 6210,
+      "five_stars": 58
+    },
+    {
+      "dt": "2026-02-14",
+      "dau": 832,
+      "gross_rmb": 10806.0,
+      "payers": 63,
+      "draws": 4700,
+      "free_draws": 4520,
+      "five_stars": 49
+    },
+    {
+      "dt": "2026-02-15",
+      "dau": 437,
+      "gross_rmb": 3330.0,
+      "payers": 4,
+      "draws": 620,
+      "free_draws": 520,
+      "five_stars": 2
+    },
+    {
+      "dt": "2026-02-16",
+      "dau": 387,
+      "gross_rmb": 258.0,
+      "payers": 3,
+      "draws": 450,
+      "free_draws": 440,
+      "five_stars": 3
+    },
+    {
+      "dt": "2026-02-17",
+      "dau": 387,
+      "gross_rmb": 150.0,
+      "payers": 5,
+      "draws": 200,
+      "free_draws": 200,
+      "five_stars": 4
+    },
+    {
+      "dt": "2026-02-18",
+      "dau": 385,
+      "gross_rmb": 2772.0,
+      "payers": 7,
+      "draws": 410,
+      "free_draws": 410,
+      "five_stars": 1
+    },
+    {
+      "dt": "2026-02-19",
+      "dau": 399,
+      "gross_rmb": 4824.0,
+      "payers": 5,
+      "draws": 460,
+      "free_draws": 460,
+      "five_stars": 5
+    },
+    {
+      "dt": "2026-02-20",
+      "dau": 382,
+      "gross_rmb": 606.0,
+      "payers": 9,
+      "draws": 410,
+      "free_draws": 400,
+      "five_stars": 2
+    },
+    {
+      "dt": "2026-02-21",
+      "dau": 439,
+      "gross_rmb": 30.0,
+      "payers": 1,
+      "draws": 450,
+      "free_draws": 450,
+      "five_stars": 3
+    },
+    {
+      "dt": "2026-02-22",
+      "dau": 431,
+      "gross_rmb": 2850.0,
+      "payers": 4,
+      "draws": 490,
+      "free_draws": 480,
+      "five_stars": 6
+    },
+    {
+      "dt": "2026-02-23",
+      "dau": 394,
+      "gross_rmb": 288.0,
+      "payers": 4,
+      "draws": 580,
+      "free_draws": 570,
+      "five_stars": 3
+    },
+    {
+      "dt": "2026-02-24",
+      "dau": 736,
+      "gross_rmb": 2910.0,
+      "payers": 6,
+      "draws": 720,
+      "free_draws": 620,
+      "five_stars": 4
+    },
+    {
+      "dt": "2026-02-25",
+      "dau": 732,
+      "gross_rmb": 150.0,
+      "payers": 5,
+      "draws": 660,
+      "free_draws": 660,
+      "five_stars": 3
+    },
+    {
+      "dt": "2026-02-26",
+      "dau": 391,
+      "gross_rmb": 7236.0,
+      "payers": 16,
+      "draws": 990,
+      "free_draws": 770,
+      "five_stars": 13
+    },
+    {
+      "dt": "2026-02-27",
+      "dau": 405,
+      "gross_rmb": 10728.0,
+      "payers": 15,
+      "draws": 1230,
+      "free_draws": 930,
+      "five_stars": 9
+    },
+    {
+      "dt": "2026-02-28",
+      "dau": 446,
+      "gross_rmb": 4494.0,
+      "payers": 10,
+      "draws": 980,
+      "free_draws": 860,
+      "five_stars": 7
+    },
+    {
+      "dt": "2026-03-01",
+      "dau": 457,
+      "gross_rmb": 150.0,
+      "payers": 5,
+      "draws": 670,
+      "free_draws": 670,
+      "five_stars": 4
+    },
+    {
+      "dt": "2026-03-02",
+      "dau": 389,
+      "gross_rmb": 8976.0,
+      "payers": 14,
+      "draws": 1150,
+      "free_draws": 1030,
+      "five_stars": 10
+    },
+    {
+      "dt": "2026-03-03",
+      "dau": 379,
+      "gross_rmb": 4422.0,
+      "payers": 18,
+      "draws": 1000,
+      "free_draws": 870,
+      "five_stars": 7
+    },
+    {
+      "dt": "2026-03-04",
+      "dau": 428,
+      "gross_rmb": 5190.0,
+      "payers": 22,
+      "draws": 1440,
+      "free_draws": 1420,
+      "five_stars": 10
+    },
+    {
+      "dt": "2026-03-05",
+      "dau": 1194,
+      "gross_rmb": 41886.0,
+      "payers": 35,
+      "draws": 11440,
+      "free_draws": 10560,
+      "five_stars": 150
+    },
+    {
+      "dt": "2026-03-06",
+      "dau": 941,
+      "gross_rmb": 40356.0,
+      "payers": 25,
+      "draws": 8670,
+      "free_draws": 7770,
+      "five_stars": 101
+    },
+    {
+      "dt": "2026-03-07",
+      "dau": 737,
+      "gross_rmb": 21366.0,
+      "payers": 18,
+      "draws": 6350,
+      "free_draws": 5860,
+      "five_stars": 81
+    },
+    {
+      "dt": "2026-03-08",
+      "dau": 475,
+      "gross_rmb": 198.0,
+      "payers": 1,
+      "draws": 450,
+      "free_draws": 440,
+      "five_stars": 4
+    },
+    {
+      "dt": "2026-03-09",
+      "dau": 411,
+      "gross_rmb": 594.0,
+      "payers": 3,
+      "draws": 570,
+      "free_draws": 550,
+      "five_stars": 4
+    },
+    {
+      "dt": "2026-03-10",
+      "dau": 780,
+      "gross_rmb": 0.0,
+      "payers": 0,
+      "draws": 450,
+      "free_draws": 450,
+      "five_stars": 2
+    },
+    {
+      "dt": "2026-03-11",
+      "dau": 850,
+      "gross_rmb": 3636.0,
+      "payers": 3,
+      "draws": 570,
+      "free_draws": 550,
+      "five_stars": 8
+    },
+    {
+      "dt": "2026-03-12",
+      "dau": 442,
+      "gross_rmb": 198.0,
+      "payers": 1,
+      "draws": 610,
+      "free_draws": 610,
+      "five_stars": 9
+    },
+    {
+      "dt": "2026-03-13",
+      "dau": 382,
+      "gross_rmb": 0.0,
+      "payers": 0,
+      "draws": 570,
+      "free_draws": 570,
+      "five_stars": 3
+    },
+    {
+      "dt": "2026-03-14",
+      "dau": 465,
+      "gross_rmb": 3636.0,
+      "payers": 3,
+      "draws": 530,
+      "free_draws": 420,
+      "five_stars": 7
+    },
+    {
+      "dt": "2026-03-15",
+      "dau": 453,
+      "gross_rmb": 0.0,
+      "payers": 0,
+      "draws": 590,
+      "free_draws": 590,
+      "five_stars": 5
+    },
+    {
+      "dt": "2026-03-16",
+      "dau": 391,
+      "gross_rmb": 0.0,
+      "payers": 0,
+      "draws": 440,
+      "free_draws": 440,
+      "five_stars": 4
+    },
+    {
+      "dt": "2026-03-17",
+      "dau": 388,
+      "gross_rmb": 396.0,
+      "payers": 2,
+      "draws": 640,
+      "free_draws": 630,
+      "five_stars": 7
+    },
+    {
+      "dt": "2026-03-18",
+      "dau": 435,
+      "gross_rmb": 594.0,
+      "payers": 3,
+      "draws": 500,
+      "free_draws": 490,
+      "five_stars": 2
+    },
+    {
+      "dt": "2026-03-19",
+      "dau": 419,
+      "gross_rmb": 396.0,
+      "payers": 2,
+      "draws": 920,
+      "free_draws": 910,
+      "five_stars": 8
+    },
+    {
+      "dt": "2026-03-20",
+      "dau": 434,
+      "gross_rmb": 0.0,
+      "payers": 0,
+      "draws": 740,
+      "free_draws": 740,
+      "five_stars": 3
+    },
+    {
+      "dt": "2026-03-21",
+      "dau": 470,
+      "gross_rmb": 0.0,
+      "payers": 0,
+      "draws": 670,
+      "free_draws": 670,
+      "five_stars": 4
+    },
+    {
+      "dt": "2026-03-22",
+      "dau": 478,
+      "gross_rmb": 4284.0,
+      "payers": 3,
+      "draws": 950,
+      "free_draws": 830,
+      "five_stars": 8
+    },
+    {
+      "dt": "2026-03-23",
+      "dau": 430,
+      "gross_rmb": 6876.0,
+      "payers": 4,
+      "draws": 940,
+      "free_draws": 830,
+      "five_stars": 5
+    },
+    {
+      "dt": "2026-03-24",
+      "dau": 875,
+      "gross_rmb": 990.0,
+      "payers": 5,
+      "draws": 1130,
+      "free_draws": 1090,
+      "five_stars": 12
+    },
+    {
+      "dt": "2026-03-25",
+      "dau": 873,
+      "gross_rmb": 14004.0,
+      "payers": 6,
+      "draws": 1290,
+      "free_draws": 1170,
+      "five_stars": 5
+    }
+  ],
+  "pools": [
+    {
+      "pool_id": 20260101,
+      "orders": 246,
+      "gross_rmb": 40566.0,
+      "draws": 15820,
+      "launch_revenue_share": 0.593699,
+      "launch_draw_share": 0.526549,
+      "pool_name": "第 1 期 limited_char",
+      "pool_type": "limited_char"
+    },
+    {
+      "pool_id": 20260102,
+      "orders": 26,
+      "gross_rmb": 15498.0,
+      "draws": 300,
+      "launch_revenue_share": 0.54007,
+      "launch_draw_share": 0.666667,
+      "pool_name": "第 1 期 limited_weapon",
+      "pool_type": "limited_weapon"
+    },
+    {
+      "pool_id": 20260111,
+      "orders": 375,
+      "gross_rmb": 72522.0,
+      "draws": 22160,
+      "launch_revenue_share": 0.520228,
+      "launch_draw_share": 0.627708,
+      "pool_name": "第 2 期 limited_char",
+      "pool_type": "limited_char"
+    },
+    {
+      "pool_id": 20260112,
+      "orders": 24,
+      "gross_rmb": 11952.0,
+      "draws": 550,
+      "launch_revenue_share": 0.587349,
+      "launch_draw_share": 0.818182,
+      "pool_name": "第 2 期 limited_weapon",
+      "pool_type": "limited_weapon"
+    },
+    {
+      "pool_id": 20260121,
+      "orders": 514,
+      "gross_rmb": 106176.0,
+      "draws": 29000,
+      "launch_revenue_share": 0.566682,
+      "launch_draw_share": 0.66069,
+      "pool_name": "第 3 期 limited_char",
+      "pool_type": "limited_char"
+    },
+    {
+      "pool_id": 20260122,
+      "orders": 25,
+      "gross_rmb": 13950.0,
+      "draws": 600,
+      "launch_revenue_share": 0.042581,
+      "launch_draw_share": 0.25,
+      "pool_name": "第 3 期 limited_weapon",
+      "pool_type": "limited_weapon"
+    },
+    {
+      "pool_id": 20260131,
+      "orders": 200,
+      "gross_rmb": 99900.0,
+      "draws": 34650,
+      "launch_revenue_share": 0.675495,
+      "launch_draw_share": 0.719481,
+      "pool_name": "第 4 期 limited_char",
+      "pool_type": "limited_char"
+    },
+    {
+      "pool_id": 20260132,
+      "orders": 70,
+      "gross_rmb": 39510.0,
+      "draws": 1300,
+      "launch_revenue_share": 0.914351,
+      "launch_draw_share": 0.846154,
+      "pool_name": "第 4 期 limited_weapon",
+      "pool_type": "limited_weapon"
+    },
+    {
+      "pool_id": 20260999,
+      "orders": 0,
+      "gross_rmb": 0.0,
+      "draws": 16900,
+      "launch_revenue_share": null,
+      "launch_draw_share": 0.285799,
+      "pool_name": "常驻",
+      "pool_type": "standard"
+    }
+  ],
+  "retention": [
+    {
+      "register_dt": "2026-01-01",
+      "new_users": 720,
+      "d1": 326,
+      "d7": 264,
+      "d30": 119
+    },
+    {
+      "register_dt": "2026-01-02",
+      "new_users": 24,
+      "d1": 15,
+      "d7": 11,
+      "d30": 4
+    },
+    {
+      "register_dt": "2026-01-03",
+      "new_users": 24,
+      "d1": 12,
+      "d7": 13,
+      "d30": 3
+    },
+    {
+      "register_dt": "2026-01-04",
+      "new_users": 24,
+      "d1": 9,
+      "d7": 10,
+      "d30": 5
+    },
+    {
+      "register_dt": "2026-01-05",
+      "new_users": 24,
+      "d1": 9,
+      "d7": 10,
+      "d30": 4
+    },
+    {
+      "register_dt": "2026-01-06",
+      "new_users": 24,
+      "d1": 13,
+      "d7": 11,
+      "d30": 6
+    },
+    {
+      "register_dt": "2026-01-07",
+      "new_users": 24,
+      "d1": 14,
+      "d7": 9,
+      "d30": 2
+    },
+    {
+      "register_dt": "2026-01-08",
+      "new_users": 24,
+      "d1": 12,
+      "d7": 7,
+      "d30": 2
+    },
+    {
+      "register_dt": "2026-01-09",
+      "new_users": 24,
+      "d1": 10,
+      "d7": 14,
+      "d30": 6
+    },
+    {
+      "register_dt": "2026-01-10",
+      "new_users": 24,
+      "d1": 7,
+      "d7": 10,
+      "d30": 5
+    },
+    {
+      "register_dt": "2026-01-11",
+      "new_users": 24,
+      "d1": 11,
+      "d7": 10,
+      "d30": 8
+    },
+    {
+      "register_dt": "2026-01-12",
+      "new_users": 24,
+      "d1": 8,
+      "d7": 7,
+      "d30": 8
+    },
+    {
+      "register_dt": "2026-01-13",
+      "new_users": 24,
+      "d1": 8,
+      "d7": 8,
+      "d30": 20
+    },
+    {
+      "register_dt": "2026-01-14",
+      "new_users": 24,
+      "d1": 13,
+      "d7": 11,
+      "d30": 12
+    },
+    {
+      "register_dt": "2026-01-15",
+      "new_users": 24,
+      "d1": 7,
+      "d7": 23,
+      "d30": 7
+    },
+    {
+      "register_dt": "2026-01-16",
+      "new_users": 24,
+      "d1": 13,
+      "d7": 19,
+      "d30": 3
+    },
+    {
+      "register_dt": "2026-01-17",
+      "new_users": 24,
+      "d1": 14,
+      "d7": 20,
+      "d30": 1
+    },
+    {
+      "register_dt": "2026-01-18",
+      "new_users": 24,
+      "d1": 9,
+      "d7": 7,
+      "d30": 3
+    },
+    {
+      "register_dt": "2026-01-19",
+      "new_users": 24,
+      "d1": 10,
+      "d7": 13,
+      "d30": 6
+    },
+    {
+      "register_dt": "2026-01-20",
+      "new_users": 24,
+      "d1": 13,
+      "d7": 11,
+      "d30": 3
+    },
+    {
+      "register_dt": "2026-01-21",
+      "new_users": 24,
+      "d1": 15,
+      "d7": 7,
+      "d30": 4
+    },
+    {
+      "register_dt": "2026-01-22",
+      "new_users": 24,
+      "d1": 12,
+      "d7": 6,
+      "d30": 5
+    },
+    {
+      "register_dt": "2026-01-23",
+      "new_users": 24,
+      "d1": 11,
+      "d7": 7,
+      "d30": 0
+    },
+    {
+      "register_dt": "2026-01-24",
+      "new_users": 24,
+      "d1": 14,
+      "d7": 6,
+      "d30": 5
+    },
+    {
+      "register_dt": "2026-01-25",
+      "new_users": 24,
+      "d1": 12,
+      "d7": 6,
+      "d30": 5
+    },
+    {
+      "register_dt": "2026-01-26",
+      "new_users": 24,
+      "d1": 14,
+      "d7": 9,
+      "d30": 8
+    },
+    {
+      "register_dt": "2026-01-27",
+      "new_users": 24,
+      "d1": 17,
+      "d7": 4,
+      "d30": 4
+    },
+    {
+      "register_dt": "2026-01-28",
+      "new_users": 24,
+      "d1": 9,
+      "d7": 7,
+      "d30": 4
+    },
+    {
+      "register_dt": "2026-01-29",
+      "new_users": 24,
+      "d1": 13,
+      "d7": 7,
+      "d30": 4
+    },
+    {
+      "register_dt": "2026-01-30",
+      "new_users": 24,
+      "d1": 7,
+      "d7": 7,
+      "d30": 4
+    },
+    {
+      "register_dt": "2026-01-31",
+      "new_users": 24,
+      "d1": 8,
+      "d7": 10,
+      "d30": 5
+    },
+    {
+      "register_dt": "2026-02-01",
+      "new_users": 24,
+      "d1": 11,
+      "d7": 8,
+      "d30": 3
+    },
+    {
+      "register_dt": "2026-02-02",
+      "new_users": 24,
+      "d1": 11,
+      "d7": 12,
+      "d30": 4
+    },
+    {
+      "register_dt": "2026-02-03",
+      "new_users": 24,
+      "d1": 8,
+      "d7": 14,
+      "d30": 9
+    },
+    {
+      "register_dt": "2026-02-04",
+      "new_users": 24,
+      "d1": 8,
+      "d7": 15,
+      "d30": 9
+    },
+    {
+      "register_dt": "2026-02-05",
+      "new_users": 24,
+      "d1": 9,
+      "d7": 23,
+      "d30": 11
+    },
+    {
+      "register_dt": "2026-02-06",
+      "new_users": 24,
+      "d1": 11,
+      "d7": 22,
+      "d30": 5
+    },
+    {
+      "register_dt": "2026-02-07",
+      "new_users": 24,
+      "d1": 10,
+      "d7": 21,
+      "d30": 2
+    },
+    {
+      "register_dt": "2026-02-08",
+      "new_users": 24,
+      "d1": 10,
+      "d7": 12,
+      "d30": 6
+    },
+    {
+      "register_dt": "2026-02-09",
+      "new_users": 24,
+      "d1": 10,
+      "d7": 7,
+      "d30": 11
+    },
+    {
+      "register_dt": "2026-02-10",
+      "new_users": 24,
+      "d1": 7,
+      "d7": 9,
+      "d30": 6
+    },
+    {
+      "register_dt": "2026-02-11",
+      "new_users": 24,
+      "d1": 14,
+      "d7": 7,
+      "d30": 4
+    },
+    {
+      "register_dt": "2026-02-12",
+      "new_users": 24,
+      "d1": 15,
+      "d7": 5,
+      "d30": 4
+    },
+    {
+      "register_dt": "2026-02-13",
+      "new_users": 24,
+      "d1": 8,
+      "d7": 10,
+      "d30": 5
+    },
+    {
+      "register_dt": "2026-02-14",
+      "new_users": 24,
+      "d1": 10,
+      "d7": 8,
+      "d30": 3
+    },
+    {
+      "register_dt": "2026-02-15",
+      "new_users": 24,
+      "d1": 11,
+      "d7": 10,
+      "d30": 2
+    },
+    {
+      "register_dt": "2026-02-16",
+      "new_users": 24,
+      "d1": 9,
+      "d7": 7,
+      "d30": 6
+    },
+    {
+      "register_dt": "2026-02-17",
+      "new_users": 24,
+      "d1": 10,
+      "d7": 8,
+      "d30": 2
+    },
+    {
+      "register_dt": "2026-02-18",
+      "new_users": 24,
+      "d1": 11,
+      "d7": 16,
+      "d30": 2
+    },
+    {
+      "register_dt": "2026-02-19",
+      "new_users": 24,
+      "d1": 11,
+      "d7": 11,
+      "d30": 4
+    },
+    {
+      "register_dt": "2026-02-20",
+      "new_users": 24,
+      "d1": 10,
+      "d7": 7,
+      "d30": 4
+    },
+    {
+      "register_dt": "2026-02-21",
+      "new_users": 24,
+      "d1": 13,
+      "d7": 13,
+      "d30": 4
+    },
+    {
+      "register_dt": "2026-02-22",
+      "new_users": 24,
+      "d1": 13,
+      "d7": 10,
+      "d30": 5
+    },
+    {
+      "register_dt": "2026-02-23",
+      "new_users": 24,
+      "d1": 11,
+      "d7": 11,
+      "d30": 13
+    },
+    {
+      "register_dt": "2026-02-24",
+      "new_users": 24,
+      "d1": 10,
+      "d7": 5,
+      "d30": null
+    },
+    {
+      "register_dt": "2026-02-25",
+      "new_users": 24,
+      "d1": 8,
+      "d7": 3,
+      "d30": null
+    },
+    {
+      "register_dt": "2026-02-26",
+      "new_users": 24,
+      "d1": 14,
+      "d7": 18,
+      "d30": null
+    },
+    {
+      "register_dt": "2026-02-27",
+      "new_users": 24,
+      "d1": 11,
+      "d7": 18,
+      "d30": null
+    },
+    {
+      "register_dt": "2026-02-28",
+      "new_users": 24,
+      "d1": 9,
+      "d7": 14,
+      "d30": null
+    },
+    {
+      "register_dt": "2026-03-01",
+      "new_users": 24,
+      "d1": 6,
+      "d7": 7,
+      "d30": null
+    },
+    {
+      "register_dt": "2026-03-02",
+      "new_users": 24,
+      "d1": 10,
+      "d7": 12,
+      "d30": null
+    },
+    {
+      "register_dt": "2026-03-03",
+      "new_users": 24,
+      "d1": 10,
+      "d7": 8,
+      "d30": null
+    },
+    {
+      "register_dt": "2026-03-04",
+      "new_users": 24,
+      "d1": 9,
+      "d7": 7,
+      "d30": null
+    },
+    {
+      "register_dt": "2026-03-05",
+      "new_users": 24,
+      "d1": 13,
+      "d7": 9,
+      "d30": null
+    },
+    {
+      "register_dt": "2026-03-06",
+      "new_users": 24,
+      "d1": 9,
+      "d7": 7,
+      "d30": null
+    },
+    {
+      "register_dt": "2026-03-07",
+      "new_users": 24,
+      "d1": 9,
+      "d7": 12,
+      "d30": null
+    },
+    {
+      "register_dt": "2026-03-08",
+      "new_users": 24,
+      "d1": 13,
+      "d7": 9,
+      "d30": null
+    },
+    {
+      "register_dt": "2026-03-09",
+      "new_users": 24,
+      "d1": 15,
+      "d7": 5,
+      "d30": null
+    },
+    {
+      "register_dt": "2026-03-10",
+      "new_users": 24,
+      "d1": 9,
+      "d7": 10,
+      "d30": null
+    },
+    {
+      "register_dt": "2026-03-11",
+      "new_users": 24,
+      "d1": 11,
+      "d7": 7,
+      "d30": null
+    },
+    {
+      "register_dt": "2026-03-12",
+      "new_users": 24,
+      "d1": 8,
+      "d7": 5,
+      "d30": null
+    },
+    {
+      "register_dt": "2026-03-13",
+      "new_users": 24,
+      "d1": 15,
+      "d7": 7,
+      "d30": null
+    },
+    {
+      "register_dt": "2026-03-14",
+      "new_users": 24,
+      "d1": 12,
+      "d7": 9,
+      "d30": null
+    },
+    {
+      "register_dt": "2026-03-15",
+      "new_users": 24,
+      "d1": 10,
+      "d7": 8,
+      "d30": null
+    },
+    {
+      "register_dt": "2026-03-16",
+      "new_users": 24,
+      "d1": 12,
+      "d7": 6,
+      "d30": null
+    },
+    {
+      "register_dt": "2026-03-17",
+      "new_users": 24,
+      "d1": 10,
+      "d7": 15,
+      "d30": null
+    },
+    {
+      "register_dt": "2026-03-18",
+      "new_users": 24,
+      "d1": 9,
+      "d7": 14,
+      "d30": null
+    },
+    {
+      "register_dt": "2026-03-19",
+      "new_users": 24,
+      "d1": 18,
+      "d7": null,
+      "d30": null
+    },
+    {
+      "register_dt": "2026-03-20",
+      "new_users": 24,
+      "d1": 12,
+      "d7": null,
+      "d30": null
+    },
+    {
+      "register_dt": "2026-03-21",
+      "new_users": 24,
+      "d1": 11,
+      "d7": null,
+      "d30": null
+    },
+    {
+      "register_dt": "2026-03-22",
+      "new_users": 24,
+      "d1": 9,
+      "d7": null,
+      "d30": null
+    },
+    {
+      "register_dt": "2026-03-23",
+      "new_users": 24,
+      "d1": 11,
+      "d7": null,
+      "d30": null
+    },
+    {
+      "register_dt": "2026-03-24",
+      "new_users": 24,
+      "d1": 6,
+      "d7": null,
+      "d30": null
+    },
+    {
+      "register_dt": "2026-03-25",
+      "new_users": 24,
+      "d1": null,
+      "d7": null,
+      "d30": null
+    }
+  ],
+  "economy": [
+    {
+      "version_id": 1,
+      "produced": 7678480.0,
+      "spent": 7491200.0
+    },
+    {
+      "version_id": 2,
+      "produced": 10919120.0,
+      "spent": 10652800.0
+    }
+  ],
+  "abyss": [
+    {
+      "stage_id": "ABYSS_1_12",
+      "attempts": 547,
+      "players": 547,
+      "full_star_users": 232,
+      "last_48h": 444.0,
+      "mean_retries": 4.1133
+    },
+    {
+      "stage_id": "ABYSS_2_12",
+      "attempts": 742,
+      "players": 742,
+      "full_star_users": 353,
+      "last_48h": 617.0,
+      "mean_retries": 4.0135
+    },
+    {
+      "stage_id": "ABYSS_3_12",
+      "attempts": 907,
+      "players": 907,
+      "full_star_users": 409,
+      "last_48h": 730.0,
+      "mean_retries": 4.0364
+    },
+    {
+      "stage_id": "ABYSS_4_12",
+      "attempts": 1077,
+      "players": 1077,
+      "full_star_users": 482,
+      "last_48h": 886.0,
+      "mean_retries": 4.0631
+    },
+    {
+      "stage_id": "ABYSS_5_12",
+      "attempts": 1254,
+      "players": 1254,
+      "full_star_users": 578,
+      "last_48h": 1026.0,
+      "mean_retries": 3.9785
+    },
+    {
+      "stage_id": "ABYSS_6_12",
+      "attempts": 1427,
+      "players": 1427,
+      "full_star_users": 636,
+      "last_48h": 1139.0,
+      "mean_retries": 3.9629
+    }
+  ],
+  "abyss_characters": [
+    {
+      "stage_id": "ABYSS_1_12",
+      "character_id": 1001,
+      "appearances": 547
+    },
+    {
+      "stage_id": "ABYSS_1_12",
+      "character_id": 1003,
+      "appearances": 305
+    },
+    {
+      "stage_id": "ABYSS_1_12",
+      "character_id": 1002,
+      "appearances": 21
+    },
+    {
+      "stage_id": "ABYSS_1_12",
+      "character_id": 1010,
+      "appearances": 18
+    },
+    {
+      "stage_id": "ABYSS_1_12",
+      "character_id": 1004,
+      "appearances": 5
+    },
+    {
+      "stage_id": "ABYSS_2_12",
+      "character_id": 1001,
+      "appearances": 742
+    },
+    {
+      "stage_id": "ABYSS_2_12",
+      "character_id": 1003,
+      "appearances": 459
+    },
+    {
+      "stage_id": "ABYSS_2_12",
+      "character_id": 1002,
+      "appearances": 60
+    },
+    {
+      "stage_id": "ABYSS_2_12",
+      "character_id": 1010,
+      "appearances": 36
+    },
+    {
+      "stage_id": "ABYSS_2_12",
+      "character_id": 1011,
+      "appearances": 36
+    },
+    {
+      "stage_id": "ABYSS_2_12",
+      "character_id": 1004,
+      "appearances": 7
+    },
+    {
+      "stage_id": "ABYSS_3_12",
+      "character_id": 1001,
+      "appearances": 907
+    },
+    {
+      "stage_id": "ABYSS_3_12",
+      "character_id": 1003,
+      "appearances": 579
+    },
+    {
+      "stage_id": "ABYSS_3_12",
+      "character_id": 1002,
+      "appearances": 76
+    },
+    {
+      "stage_id": "ABYSS_3_12",
+      "character_id": 1011,
+      "appearances": 46
+    },
+    {
+      "stage_id": "ABYSS_3_12",
+      "character_id": 1010,
+      "appearances": 37
+    },
+    {
+      "stage_id": "ABYSS_3_12",
+      "character_id": 1004,
+      "appearances": 10
+    },
+    {
+      "stage_id": "ABYSS_4_12",
+      "character_id": 1001,
+      "appearances": 1077
+    },
+    {
+      "stage_id": "ABYSS_4_12",
+      "character_id": 1003,
+      "appearances": 698
+    },
+    {
+      "stage_id": "ABYSS_4_12",
+      "character_id": 1002,
+      "appearances": 133
+    },
+    {
+      "stage_id": "ABYSS_4_12",
+      "character_id": 1012,
+      "appearances": 49
+    },
+    {
+      "stage_id": "ABYSS_4_12",
+      "character_id": 1011,
+      "appearances": 48
+    },
+    {
+      "stage_id": "ABYSS_4_12",
+      "character_id": 1010,
+      "appearances": 37
+    },
+    {
+      "stage_id": "ABYSS_4_12",
+      "character_id": 1004,
+      "appearances": 15
+    },
+    {
+      "stage_id": "ABYSS_5_12",
+      "character_id": 1001,
+      "appearances": 1254
+    },
+    {
+      "stage_id": "ABYSS_5_12",
+      "character_id": 1003,
+      "appearances": 827
+    },
+    {
+      "stage_id": "ABYSS_5_12",
+      "character_id": 1002,
+      "appearances": 206
+    },
+    {
+      "stage_id": "ABYSS_5_12",
+      "character_id": 1012,
+      "appearances": 67
+    },
+    {
+      "stage_id": "ABYSS_5_12",
+      "character_id": 1013,
+      "appearances": 59
+    },
+    {
+      "stage_id": "ABYSS_5_12",
+      "character_id": 1011,
+      "appearances": 48
+    },
+    {
+      "stage_id": "ABYSS_5_12",
+      "character_id": 1010,
+      "appearances": 37
+    },
+    {
+      "stage_id": "ABYSS_5_12",
+      "character_id": 1004,
+      "appearances": 16
+    },
+    {
+      "stage_id": "ABYSS_6_12",
+      "character_id": 1001,
+      "appearances": 1427
+    },
+    {
+      "stage_id": "ABYSS_6_12",
+      "character_id": 1003,
+      "appearances": 938
+    },
+    {
+      "stage_id": "ABYSS_6_12",
+      "character_id": 1002,
+      "appearances": 229
+    },
+    {
+      "stage_id": "ABYSS_6_12",
+      "character_id": 1013,
+      "appearances": 90
+    },
+    {
+      "stage_id": "ABYSS_6_12",
+      "character_id": 1012,
+      "appearances": 67
+    },
+    {
+      "stage_id": "ABYSS_6_12",
+      "character_id": 1011,
+      "appearances": 48
+    },
+    {
+      "stage_id": "ABYSS_6_12",
+      "character_id": 1010,
+      "appearances": 37
+    },
+    {
+      "stage_id": "ABYSS_6_12",
+      "character_id": 1004,
+      "appearances": 19
+    }
+  ],
+  "content": [
+    {
+      "stage_id": "EXPLORATION_V1",
+      "players": 736,
+      "mean_account_age": 4.981
+    },
+    {
+      "stage_id": "EXPLORATION_V2",
+      "players": 878,
+      "mean_account_age": 14.1041
+    },
+    {
+      "stage_id": "STORY_V1",
+      "players": 736,
+      "mean_account_age": 4.981
+    },
+    {
+      "stage_id": "STORY_V2",
+      "players": 878,
+      "mean_account_age": 14.1041
+    }
+  ],
+  "version_pur": [
+    {
+      "version_id": 1,
+      "active_users": 1704,
+      "payers": 313,
+      "pur": 0.1837
+    },
+    {
+      "version_id": 2,
+      "active_users": 2710,
+      "payers": 436,
+      "pur": 0.1609
+    }
+  ],
+  "monthly_arppu": [
+    {
+      "calendar_month": "2026-01",
+      "payers": 236,
+      "gross_rmb": 105276.0,
+      "arppu": 446.084746
+    },
+    {
+      "calendar_month": "2026-02",
+      "payers": 360,
+      "gross_rmb": 136650.0,
+      "arppu": 379.583333
+    }
+  ],
+  "growth": [
+    {
+      "cid": 1010,
+      "eligible": 59,
+      "upgraded": 41.0
+    },
+    {
+      "cid": 1011,
+      "eligible": 81,
+      "upgraded": 55.0
+    },
+    {
+      "cid": 1012,
+      "eligible": 140,
+      "upgraded": 94.0
+    },
+    {
+      "cid": 1013,
+      "eligible": 184,
+      "upgraded": 111.0
+    }
+  ]
+}
