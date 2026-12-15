@@ -1,0 +1,11 @@
+local/
+local.*
+__pycache__/
+*.pyc
+.env*
+.venv/
+*.duckdb*
+*.log
+*.tsv
+spec.md
+game_types.md

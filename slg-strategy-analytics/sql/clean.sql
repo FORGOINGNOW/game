@@ -1,0 +1,2 @@
+create table dwd_farm_bot_pool as select distinct defender_uid uid from (select defender_uid,count(*) over w n,sum(defender_troops_lost) over w lost,sum(plundered_resources) over w stolen from dwd_pvp_battle_log where battle_type='CITY_RAID' window w as(partition by attacker_uid,defender_uid order by dt::date range between interval 6 day preceding and current row)) where n>=5 and lost<100 and stolen>5000000;
+update dws_user_daily_snapshot set is_farm_bot_suspect=if(uid in (select uid from dwd_farm_bot_pool),1,0);

@@ -1,0 +1,2 @@
+create table dwd_studio_bot_pool as with ip as (select client_ip_hash from dwd_login_log group by 1 having count(distinct role_id)>15) select role_id from dwd_login_log join ip using(client_ip_hash) join dws_role_daily_snapshot using(role_id,dt) group by 1 having avg(session_duration)>57600 and max(combat_power)=min(combat_power);
+create table dwd_rmt_risk_log as select * from dwd_auction_trade_log qualify total_gold_price/quantity>8*median(total_gold_price/quantity) over(partition by server_id,dt,item_category);
